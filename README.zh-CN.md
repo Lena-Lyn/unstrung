@@ -1,21 +1,67 @@
-# Unstrung（无弦）
+<div align="center">
 
-> 「潜不解音声，而畜素琴一张，无弦，每有酒适，辄抚弄以寄其意。」——《晋书·陶潜传》
+# Unstrung · 无弦
+
+**基于 Rust + Tauri + Three.js 的因果演奏与 13 通道多乐器声学引擎**
+
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#开源协议与声明)
+[![Rust](https://img.shields.io/badge/Rust-2024%20Edition-orange.svg)](https://www.rust-lang.org/)
+[![Desktop](https://img.shields.io/badge/Desktop-Tauri%20v2%20%2B%20Three.js-1e293b.svg)](https://v2.tauri.app/)
+[![Audio](https://img.shields.io/badge/Audio-13--Ch%20cpal%20(%3C5ms)-22c55e.svg)](#仓库与系统架构)
+[![Repertoire](https://img.shields.io/badge/Scores-8%20Public--Domain%20Works-a855f7.svg)](#内置公版曲库8-首钢琴与多乐器谱面)
 
 [English](./README.md) | **简体中文**
 
-**Unstrung（无弦）** 是一个跨平台 Rust + Tauri + Three.js 音乐演奏与编配引擎。整个系统的架构建立在一条明确的职责边界上：
-- **确定性引擎（System 1）**：负责和声结构、声部进行、13 通道多乐器实时音频渲染（`cpal`）、乐句弹性量化、乐句弧线力度塑形，以及无损动作序列与 MIDI 读写。
-- **演奏者本人（System 2）**：只负责时间、停顿、呼吸、强弱起伏与审美判断，无需先经过多年五线谱和乐器指法训练。
-- **零输入因果硬门控**：你不碰键盘、鼠标或传感器，乐句就停在原地等待；所有声音都由你的实时动作直接触发，而不是背后自动播放的伴奏轨道。
+</div>
 
-每次演奏都可以无损导出为可编辑的物理动作序列（`.unstrung-act`）、标准 MIDI（`.mid`）或离线渲染的立体声音频（`.wav`，macOS 支持 `.m4a`）。
+> 「潜不解音声，而畜素琴一张，无弦，每有酒适，辄抚弄以寄其意。」——《晋书·陶潜传》
+
+<p align="center">
+  <img src="./docs/media/stage-unified-instrument.png" alt="Unstrung 统一乐器 3D 舞台实机截图 — 欧拉 Tonnetz 和声阵列、乐句弧线与 88 键实时镜像" width="100%" />
+  <br />
+  <sub><b>统一乐器 3D 舞台（实机渲染）</b> — 左侧为欧拉 Tonnetz 六边形和声区，中央为乐句张力曲线，右侧为曲面背光演奏键与实时乐句轨迹弧，底部为 88 键同步镜像条。</sub>
+</p>
 
 ---
 
-## 仓库结构
+## 实机画面
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./docs/media/stage-concert-grand.png" alt="Unstrung 778 网格三角钢琴 3D 舞台实机截图" width="100%" />
+      <br />
+      <sub><b>音乐会三角钢琴 3D 舞台（CC0，778 个网格）</b><br/>演奏德彪西《月光》时的实时键位与踏板联动（50 个并发复音）。</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="./docs/media/repertoire-multi-instrument.png" alt="Unstrung 多乐器公版曲库与离线音频导出实机截图" width="100%" />
+      <br />
+      <sub><b>多乐器公版曲库与一键离线导出</b><br/>内置 8 首公版钢琴、古典吉他、古筝、琵琶、日本筝与长笛谱面，支持直接导出 <code>.wav</code> / <code>.m4a</code>。</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 核心思路：职责边界拆分
+
+现有音乐软件通常落在两个极端：要么要求先学几年五线谱和乐器指法，要么干脆交给黑盒 AI 直接生成一整段无法修改的音频。**Unstrung（无弦）** 把问题拆成了清晰的边界：
+
+- **确定性引擎（System 1）**：负责和声结构、声部进行、13 通道多乐器实时音频渲染（`cpal`）、乐句弹性量化、乐句弧线力度塑形，以及无损动作序列与 MIDI 读写。
+- **演奏者本人（System 2）**：只负责时间、停顿、呼吸、强弱起伏与实时听觉判断，不需要背指法或五线谱。
+- **零输入因果硬门控**：你不碰键盘、鼠标或传感器，乐句就停在原地等待；所有声音都由你的实时动作直接触发，而不是背后自动播放的伴奏轨道。
+
+每次演奏都可以无损导出为可编辑的物理动作序列（`.unstrung-act`）、标准 MIDI（`.mid`）或离线渲染的 48 kHz 立体声音频（`.wav`，macOS 支持 `.m4a`）。
+
+---
+
+## 仓库与系统架构
 
 所有实时状态机、音频合成、持久化存储和协议定义都集中在 Rust 工作区（`crates/`）中；前端（`apps/desktop/web`）只负责 3D 展示、输入转发与设置面板，没有任何重复的音频引擎或乐理逻辑。
+
+<p align="center">
+  <img src="./docs/media/architecture.svg" alt="Unstrung 系统边界与信号架构图" width="100%" />
+</p>
 
 ```text
 unstrung/

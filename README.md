@@ -1,21 +1,67 @@
-# Unstrung (无弦)
+<div align="center">
 
-> *"He did not know notation or strings, yet kept a stringless zither, moving his hands over it whenever moved to express what was in his mind."* — Book of Jin, Biography of Tao Yuanming (4th century)
+# Unstrung · 无弦
+
+**Causal Musical Performance & 13-Channel Multi-Instrument Engine in Rust + Tauri + Three.js**
+
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license--attribution)
+[![Rust](https://img.shields.io/badge/Rust-2024%20Edition-orange.svg)](https://www.rust-lang.org/)
+[![Desktop](https://img.shields.io/badge/Desktop-Tauri%20v2%20%2B%20Three.js-1e293b.svg)](https://v2.tauri.app/)
+[![Audio](https://img.shields.io/badge/Audio-13--Ch%20cpal%20(%3C5ms)-22c55e.svg)](#architecture-overview)
+[![Repertoire](https://img.shields.io/badge/Scores-8%20Public--Domain%20Works-a855f7.svg)](#bundled-public-domain-repertoire-8-multi-instrument-scores)
 
 **English** | [简体中文](./README.zh-CN.md)
 
-**Unstrung** is a cross-platform Rust + Tauri + Three.js musical performance and arrangement engine designed around a strict boundary separation:
-- **Deterministic engine (System 1)**: harmonic structure, voice-leading, 13-channel multi-instrument audio rendering (`cpal`), elastic phrase quantization, velocity phrase-arc shaping, and lossless action-sequence / MIDI I/O.
-- **Human performer (System 2)**: timing, phrasing, pauses, dynamics, tension shifts, and aesthetic judgment — without requiring years of staff-reading or instrument fingering drills.
-- **Strict zero-input causal hard gate**: when the performer stops moving or pressing, the engine stops advancing. Sound is caused directly by human input, never played behind the performer's back like a black-box backing track.
+</div>
 
-Every performance exports as editable, lossless physical action sequences (`.unstrung-act`), Standard MIDI (`.mid`), or offline-rendered stereo audio (`.wav` / `.m4a` on macOS).
+> *"He did not know notation or strings, yet kept a stringless zither, moving his hands over it whenever moved to express what was in his mind."* — Book of Jin, Biography of Tao Yuanming (4th century)
+
+<p align="center">
+  <img src="./docs/media/stage-unified-instrument.png" alt="Unstrung Sculpted Unified Instrument 3D Stage — Live Euler Tonnetz, Phrase Arcs, and 88-Key Mirror" width="100%" />
+  <br />
+  <sub><b>Unified Instrument 3D Stage</b> — Live Euler Tonnetz harmony deck (left), phrase tension curve (center), curved backlit performance keys with real-time parabolic phrase arcs (right), and 88-key mirror strip below.</sub>
+</p>
+
+---
+
+## Visual Tour
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./docs/media/stage-concert-grand.png" alt="Unstrung 778-Mesh Concert Grand Piano 3D Stage" width="100%" />
+      <br />
+      <sub><b>Concert Grand 3D Stage (CC0, 778 meshes)</b><br/>Real-time key &amp; pedal sync driven by the Rust engine while playing <i>Clair de Lune</i> (50 active voices).</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="./docs/media/repertoire-multi-instrument.png" alt="Unstrung Multi-Instrument Public-Domain Repertoire and Audio Export" width="100%" />
+      <br />
+      <sub><b>Multi-Instrument Repertoire &amp; Studio Export</b><br/>8 public-domain piano, classical guitar, guzheng, pipa, koto &amp; flute scores with one-click offline <code>.wav</code> / <code>.m4a</code> export.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Core Idea: System Boundary Design
+
+Most music tools either require years of staff-reading and muscle-memory drills, or replace the human completely with black-box AI audio generation. **Unstrung** splits the problem along a strict boundary:
+
+- **Deterministic Rust Engine (System 1)**: harmonic structure, voice-leading, 13-channel multi-instrument audio synthesis (`cpal`), elastic phrase quantization, phrase-arc velocity shaping, and lossless action-sequence / MIDI I/O.
+- **Human Performer (System 2)**: timing, rubato, pauses, dynamics, tension shifts, and real-time ear verification — with zero fingering memorization.
+- **Zero-Input Causal Hard Gate**: when you stop pressing or moving, the phrase waits in place. Sound happens only because of your direct physical input, never as a hidden backing track.
+
+Every performance exports as an editable, lossless physical action sequence (`.unstrung-act`), Standard MIDI (`.mid`), or offline-rendered 48 kHz stereo audio (`.wav`, plus `.m4a` on macOS).
 
 ---
 
 ## Architecture Overview
 
-All real-time musical state, DSP synthesis, persistence, and protocol logic live in a single Rust workspace (`crates/`). The desktop UI (`apps/desktop/web`) is pure 3D presentation and input forwarding with zero duplicated audio or theory engines.
+All real-time musical state, DSP synthesis, persistence, and protocol logic live in a single Rust workspace (`crates/`). The frontend (`apps/desktop/web`) is strictly 3D presentation and input forwarding with zero duplicated audio or theory code.
+
+<p align="center">
+  <img src="./docs/media/architecture.svg" alt="Unstrung System Boundary and Signal Architecture Diagram" width="100%" />
+</p>
 
 ```text
 unstrung/
@@ -30,14 +76,14 @@ unstrung/
 ├── crates/
 │   ├── unstrung-protocol/        # Domain structs, config schema, WS/HTTP DTOs, MARW v1 codec
 │   ├── unstrung-theory/          # Harmony projection, Elastic Gate, Phrase-Arc Shaper, MIDI I/O, Style Fingerprints
-│   ├── unstrung-audio/           # Lock-free cpal engine, SF2/SFZ/EXS24 loaders, Hall Reverb, Offline Audio Export, Mic breath/humming capture
+│   ├── unstrung-audio/           # Lock-free cpal engine, SF2/SFZ/EXS24 loaders, Hall Reverb, Offline Audio Export, Mic capture
 │   ├── unstrung-conductor/       # Causal conductor FSM, two-hand kinematics, Typing-to-Music, MARW CPU inference, ActionSequence recorder
 │   ├── unstrung-providers/       # Layered config loader, SQLite store, OpenAI-compatible LLM client, GPU Worker client
 │   └── unstrung-server/          # Embeddable UnstrungRuntime + standalone `unstrung-engine` (WS + REST + OSC)
 ├── apps/desktop/
 │   ├── web/                      # React 19 + Three.js 3D stage, Broadcast Mode, fixed Tonnetz view, EN/ZH i18n
 │   └── src-tauri/                # Tauri v2 native desktop shell embedding `unstrung-server`
-├── services/gpu-worker/          # Optional Python FastAPI worker (CUDA / MPS / CPU): humming transcription, stem separation, MARW calibration
+├── services/gpu-worker/          # Optional Python FastAPI worker (CUDA / MPS / CPU): humming transcription, stem separation, MARW training
 └── firmware/pico_fsr_reference/  # Reference 250 Hz Raspberry Pi Pico + FSR continuous analog input firmware
 ```
 
@@ -79,7 +125,7 @@ python3 scripts/setup_soundfonts.py
 python3 scripts/setup_soundfonts.py --pack generaluser
 ```
 
-*(Advanced users who already own local SFZ or macOS EXS24/CAF libraries can point `[[soundbanks]]` in `config.local.toml` directly to their local files.)*
+*(Users who already own local SFZ or macOS EXS24/CAF libraries can point `[[soundbanks]]` in `config.local.toml` directly to their local files.)*
 
 ### 2. Build Frontend & Run Native Engine + Web UI
 
@@ -112,7 +158,7 @@ cargo run --release
 
 ## Engineering Status & Known Boundaries
 
-Unstrung treats hardware, acoustic, and model limits explicitly rather than hiding them behind mocks:
+Unstrung surfaces hardware, acoustic, and model boundaries explicitly rather than hiding them behind mocks:
 
 | Capability | Current Status | Notes / Known Limits |
 | :--- | :--- | :--- |
