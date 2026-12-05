@@ -4,6 +4,7 @@
 
 **基于 Rust + Tauri + Three.js 的因果演奏与 13 通道多乐器声学引擎**
 
+[![CI](https://github.com/Lena-Lyn/unstrung/actions/workflows/ci.yml/badge.svg)](https://github.com/Lena-Lyn/unstrung/actions/workflows/ci.yml)
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#开源协议与声明)
 [![Rust](https://img.shields.io/badge/Rust-2024%20Edition-orange.svg)](https://www.rust-lang.org/)
 [![Desktop](https://img.shields.io/badge/Desktop-Tauri%20v2%20%2B%20Three.js-1e293b.svg)](https://v2.tauri.app/)
@@ -109,6 +110,8 @@ unstrung/
 ---
 
 ## 快速开始（无需任何商业宿主软件）
+
+> **不想自己配环境编译？** 发布版本标签（如 `v0.1.0`）后，可直接前往 [GitHub Releases](https://github.com/Lena-Lyn/unstrung/releases) 下载 macOS（`.dmg`）、Windows（`.exe` / `.msi`）或 Linux（`.AppImage` / `.deb`）安装包，再执行下面第 1 步拉取免费开源音色即可出声。
 
 ### 环境要求
 - Rust 工具链（`1.85+`，Edition 2024）

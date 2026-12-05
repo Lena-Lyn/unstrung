@@ -1,0 +1,99 @@
+name: Release Desktop Installers
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag_name:
+        description: "Release tag (e.g. v0.1.0)"
+        required: true
+        default: "v0.1.0"
+
+permissions:
+  contents: write
+
+jobs:
+  publish-tauri:
+    name: Build Installer (${{ matrix.platform }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: macos-aarch64
+            os: macos-latest
+            args: ""
+          - platform: windows-x86_64
+            os: windows-latest
+            args: ""
+          - platform: linux-x86_64
+            os: ubuntu-22.04
+            args: ""
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Linux Tauri & audio dependencies
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            libwebkit2gtk-4.1-dev \
+            libappindicator3-dev \
+            librsvg2-dev \
+            patchelf \
+            libasound2-dev \
+            libudev-dev \
+            libhidapi-dev \
+            libgtk-3-dev \
+            pkg-config
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: apps/desktop/web/pnpm-lock.yaml
+
+      - name: Install Rust stable
+        uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: |
+            . -> target
+            apps/desktop/src-tauri -> target
+
+      - name: Install frontend dependencies & build dist
+        working-directory: apps/desktop/web
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm run build
+
+      - name: Build Tauri installers and upload to GitHub Release
+        uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          projectPath: apps/desktop/src-tauri
+          tagName: ${{ github.event_name == 'workflow_dispatch' && inputs.tag_name || github.ref_name }}
+          releaseName: "Unstrung ${{ github.event_name == 'workflow_dispatch' && inputs.tag_name || github.ref_name }}"
+          releaseBody: |
+            ## Unstrung (无弦) Desktop Release
+
+            Cross-platform installers (macOS Apple Silicon `.dmg`, Windows `.exe`/`.msi`, Linux `.AppImage`/`.deb`) bundling the native Rust 13-channel audio engine and 8 public-domain classical & traditional scores.
+
+            ### First-Time SoundFont Setup (No Commercial DAW Required)
+            No proprietary audio samples are bundled. To download the MIT-licensed General MIDI SoundFont (`MuseScore_General.sf2` or lightweight 30 MB `GeneralUser-GS.sf2`), run:
+            ```bash
+            python3 scripts/setup_soundfonts.py --pack generaluser
+            ```
+            *(Or point Settings -> SoundBanks to any local `.sf2`, `.sfz`, or macOS `.exs` library you already own.)*
+          releaseDraft: true
+          prerelease: false
+          args: ${{ matrix.args }}

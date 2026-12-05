@@ -4,6 +4,7 @@
 
 **Causal Musical Performance & 13-Channel Multi-Instrument Engine in Rust + Tauri + Three.js**
 
+[![CI](https://github.com/Lena-Lyn/unstrung/actions/workflows/ci.yml/badge.svg)](https://github.com/Lena-Lyn/unstrung/actions/workflows/ci.yml)
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license--attribution)
 [![Rust](https://img.shields.io/badge/Rust-2024%20Edition-orange.svg)](https://www.rust-lang.org/)
 [![Desktop](https://img.shields.io/badge/Desktop-Tauri%20v2%20%2B%20Three.js-1e293b.svg)](https://v2.tauri.app/)
@@ -109,6 +110,8 @@ You can import any personal `.mid` or `.unstrung.json` score locally through the
 ---
 
 ## Quick Start (Zero Commercial DAW Required)
+
+> **Just want to try it without compiling?** Download prebuilt macOS (`.dmg`), Windows (`.exe` / `.msi`), or Linux (`.AppImage` / `.deb`) installers from [GitHub Releases](https://github.com/Lena-Lyn/unstrung/releases) once a version tag (e.g. `v0.1.0`) is published, then run step 1 below to fetch an open-license SoundFont.
 
 ### Prerequisites
 - Rust toolchain (`1.85+`, Edition 2024)
