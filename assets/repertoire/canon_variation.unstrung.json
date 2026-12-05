@@ -1,0 +1,1875 @@
+{
+  "schemaVersion": 4,
+  "id": "canon_variation",
+  "title": "《D大调卡农 · 浪漫张力变奏》",
+  "titleEn": "Canon Variation in D",
+  "subtitle": "黄金引力环三段变奏（24小节）",
+  "composer": "Pachelbel / Unstrung 浪漫变奏编配",
+  "composerEn": "Johann Pachelbel / Unstrung Arrangement",
+  "homeTonicPc": 2,
+  "isMinorMode": false,
+  "baseBpm": 76,
+  "beatsPerMeasure": 4,
+  "defaultArpStyle": "baroque_wave",
+  "difficulty": "beginner",
+  "tags": [
+    "classical",
+    "baroque",
+    "piano",
+    "d-major"
+  ],
+  "durationSec": 75.8,
+  "favorite": false,
+  "source": "seed",
+  "description": "完整演示经典下行和声重力环（I → V → vi → iii → IV → I → IV → V）在 Tonnetz 六边形空间中的几何闭环与三层密度演进。",
+  "measures": [
+    {
+      "measureIndex": 0,
+      "sectionName": "变奏 I · 巴洛克清泉",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.96,
+      "causalNote": "D 大调卡农黄金引力循环启动：I → V 沿 Tonnetz 水平五度轴右移，右手 3→2 宁静下行。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj",
+            "bassRelPc": null,
+            "roman": "I",
+            "isBorrowed": false,
+            "tension": 0.12,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.48,
+          "pedalDepth": 0.72,
+          "pedalRefresh": true,
+          "arpDensity": 4
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "maj",
+            "bassRelPc": null,
+            "roman": "V",
+            "isBorrowed": false,
+            "tension": 0.64,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.5,
+          "pedalDepth": 0.7,
+          "pedalRefresh": true,
+          "arpDensity": 4
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "relSemitone": 4,
+          "velocity": 72,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": 2,
+          "velocity": 70,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 1,
+      "sectionName": "变奏 I · 巴洛克清泉",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.98,
+      "causalNote": "vi7 → iii7 在冰蓝菱形区并行滑移，延续完美的巴洛克级进贝斯骨架。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 9,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "vi7",
+            "isBorrowed": false,
+            "tension": 0.34,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.5,
+          "pedalDepth": 0.74,
+          "pedalRefresh": true,
+          "arpDensity": 4
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 4,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "iii7",
+            "isBorrowed": false,
+            "tension": 0.42,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.48,
+          "pedalDepth": 0.74,
+          "pedalRefresh": true,
+          "arpDensity": 4
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "relSemitone": 0,
+          "velocity": 72,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": -1,
+          "velocity": 68,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 2,
+      "sectionName": "变奏 I · 巴洛克清泉",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.99,
+      "causalNote": "IVmaj7 → I/3 温暖承托低回旋律 6̣→5̣，重力场呈现优雅对称的回旋。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.48,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.52,
+          "pedalDepth": 0.76,
+          "pedalRefresh": true,
+          "arpDensity": 4
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj",
+            "bassRelPc": 4,
+            "roman": "I/3",
+            "isBorrowed": false,
+            "tension": 0.24,
+            "tensionPhase": "resolving"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.5,
+          "pedalDepth": 0.72,
+          "pedalRefresh": true,
+          "arpDensity": 4
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "relSemitone": -3,
+          "velocity": 72,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": -5,
+          "velocity": 68,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 3,
+      "sectionName": "变奏 I · 巴洛克清泉",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.93,
+      "causalNote": "IV → V7 抬升属功能张力，6̣→7̣ 导音仰望主音，完成第一轮八和弦重力轨道！",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.48,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.54,
+          "pedalDepth": 0.74,
+          "pedalRefresh": true,
+          "arpDensity": 4
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "dom7",
+            "bassRelPc": null,
+            "roman": "V7",
+            "isBorrowed": false,
+            "tension": 0.78,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.58,
+          "pedalDepth": 0.72,
+          "pedalRefresh": true,
+          "arpDensity": 4
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "relSemitone": -3,
+          "velocity": 74,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": -1,
+          "velocity": 78,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 4,
+      "sectionName": "变奏 I · 巴洛克清泉",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1,
+      "causalNote": "进入四分音符抒情复调变奏：同样的左手引力环，右手织出更明亮的弧形攀升。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj",
+            "bassRelPc": null,
+            "roman": "I",
+            "isBorrowed": false,
+            "tension": 0.12,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.58,
+          "pedalDepth": 0.76,
+          "pedalRefresh": true,
+          "arpDensity": 4
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "maj",
+            "bassRelPc": null,
+            "roman": "V",
+            "isBorrowed": false,
+            "tension": 0.64,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.6,
+          "pedalDepth": 0.74,
+          "pedalRefresh": true,
+          "arpDensity": 4
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": 4,
+          "velocity": 78,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": 7,
+          "velocity": 80,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": 9,
+          "velocity": 82,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": 7,
+          "velocity": 76,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 5,
+      "sectionName": "变奏 I · 巴洛克清泉",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.01,
+      "causalNote": "vi7 → iii7 与右手下行又折返的线条交错呼应。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 9,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "vi7",
+            "isBorrowed": false,
+            "tension": 0.34,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.6,
+          "pedalDepth": 0.76,
+          "pedalRefresh": true,
+          "arpDensity": 4
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 4,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "iii7",
+            "isBorrowed": false,
+            "tension": 0.42,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.58,
+          "pedalDepth": 0.74,
+          "pedalRefresh": true,
+          "arpDensity": 4
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": 4,
+          "velocity": 78,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": 2,
+          "velocity": 74,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": 0,
+          "velocity": 76,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": 4,
+          "velocity": 78,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 6,
+      "sectionName": "变奏 I · 巴洛克清泉",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1,
+      "causalNote": "右手 4→3→2→1 晶莹流淌，金色飞弧呈现均匀短跳的珍珠质感。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.48,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.62,
+          "pedalDepth": 0.78,
+          "pedalRefresh": true,
+          "arpDensity": 4
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj",
+            "bassRelPc": 4,
+            "roman": "I/3",
+            "isBorrowed": false,
+            "tension": 0.24,
+            "tensionPhase": "resolving"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.6,
+          "pedalDepth": 0.76,
+          "pedalRefresh": true,
+          "arpDensity": 4
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": 5,
+          "velocity": 82,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": 4,
+          "velocity": 78,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": 2,
+          "velocity": 76,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": 0,
+          "velocity": 74,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 7,
+      "sectionName": "变奏 I · 巴洛克清泉",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.94,
+      "causalNote": "属七冲上高位导音 C#6，引出八分音符浪涌的第二变奏！",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.48,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.64,
+          "pedalDepth": 0.76,
+          "pedalRefresh": true,
+          "arpDensity": 4
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "dom7",
+            "bassRelPc": null,
+            "roman": "V7",
+            "isBorrowed": false,
+            "tension": 0.78,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.68,
+          "pedalDepth": 0.74,
+          "pedalRefresh": true,
+          "arpDensity": 4
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": 5,
+          "velocity": 82,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": 9,
+          "velocity": 86,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": 7,
+          "velocity": 84,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": 11,
+          "velocity": 88,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 8,
+      "sectionName": "变奏 II · 浪漫流光",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.03,
+      "causalNote": "浪漫流光变奏！右手八分音符编织闪耀光网，左手相位轮同步提速至六连波浪。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj",
+            "bassRelPc": null,
+            "roman": "I",
+            "isBorrowed": false,
+            "tension": 0.12,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.72,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 6
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "maj",
+            "bassRelPc": null,
+            "roman": "V",
+            "isBorrowed": false,
+            "tension": 0.64,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.74,
+          "pedalDepth": 0.78,
+          "pedalRefresh": true,
+          "arpDensity": 6
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 0.5,
+          "relSemitone": 12,
+          "velocity": 90,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.5,
+          "duration": 0.5,
+          "relSemitone": 11,
+          "velocity": 84,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": 12,
+          "velocity": 88,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": 4,
+          "velocity": 80,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 0.5,
+          "relSemitone": 7,
+          "velocity": 84,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.5,
+          "duration": 0.5,
+          "relSemitone": 11,
+          "velocity": 86,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3,
+          "duration": 0.5,
+          "relSemitone": 14,
+          "velocity": 92,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.5,
+          "duration": 0.5,
+          "relSemitone": 11,
+          "velocity": 84,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 9,
+      "sectionName": "变奏 II · 浪漫流光",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.04,
+      "causalNote": "冰蓝小调区流畅穿行，金色飞弧在右翼矩阵高频跃迁，展现卡农严密的几何秩序。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 9,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "vi7",
+            "isBorrowed": false,
+            "tension": 0.34,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.74,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 6
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 4,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "iii7",
+            "isBorrowed": false,
+            "tension": 0.42,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.72,
+          "pedalDepth": 0.78,
+          "pedalRefresh": true,
+          "arpDensity": 6
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 0.5,
+          "relSemitone": 9,
+          "velocity": 88,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.5,
+          "duration": 0.5,
+          "relSemitone": 7,
+          "velocity": 82,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": 9,
+          "velocity": 86,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": 12,
+          "velocity": 90,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 0.5,
+          "relSemitone": 11,
+          "velocity": 88,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.5,
+          "duration": 0.5,
+          "relSemitone": 9,
+          "velocity": 82,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3,
+          "duration": 0.5,
+          "relSemitone": 7,
+          "velocity": 84,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.5,
+          "duration": 0.5,
+          "relSemitone": 4,
+          "velocity": 80,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 10,
+      "sectionName": "变奏 II · 浪漫流光",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.02,
+      "causalNote": "下属暖金与主转位相互映照，宽阔三和弦分解飞弧构成极佳的视觉节律。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.48,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.76,
+          "pedalDepth": 0.82,
+          "pedalRefresh": true,
+          "arpDensity": 6
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj",
+            "bassRelPc": 4,
+            "roman": "I/3",
+            "isBorrowed": false,
+            "tension": 0.24,
+            "tensionPhase": "resolving"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.74,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 6
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 0.5,
+          "relSemitone": 5,
+          "velocity": 88,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.5,
+          "duration": 0.5,
+          "relSemitone": 9,
+          "velocity": 86,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": 12,
+          "velocity": 92,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": 9,
+          "velocity": 84,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 0.5,
+          "relSemitone": 7,
+          "velocity": 86,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.5,
+          "duration": 0.5,
+          "relSemitone": 4,
+          "velocity": 82,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3,
+          "duration": 0.5,
+          "relSemitone": 7,
+          "velocity": 84,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.5,
+          "duration": 0.5,
+          "relSemitone": 12,
+          "velocity": 90,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 11,
+      "sectionName": "变奏 II · 浪漫流光",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.94,
+      "causalNote": "音阶直攀 G6 峰顶，在 V7 上短暂停顿蓄力，引出辉煌灿烂的第三变奏！",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.48,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.78,
+          "pedalDepth": 0.82,
+          "pedalRefresh": true,
+          "arpDensity": 6
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "dom7",
+            "bassRelPc": null,
+            "roman": "V7",
+            "isBorrowed": false,
+            "tension": 0.78,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.84,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 6
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 0.5,
+          "relSemitone": 12,
+          "velocity": 90,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.5,
+          "duration": 0.5,
+          "relSemitone": 14,
+          "velocity": 92,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": 16,
+          "velocity": 96,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": 17,
+          "velocity": 98,
+          "articulation": "climax",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": 16,
+          "velocity": 98,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": 14,
+          "velocity": 96,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 12,
+      "sectionName": "变奏 II · 浪漫流光",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.01,
+      "causalNote": "宽广的抒情长句于高八度舒展，左手切换为更绵密的水波琶音。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj",
+            "bassRelPc": null,
+            "roman": "I",
+            "isBorrowed": false,
+            "tension": 0.12,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "raindrop_wave",
+          "dynamics": 0.82,
+          "pedalDepth": 0.84,
+          "pedalRefresh": true,
+          "arpDensity": null
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1.5,
+          "relSemitone": 16,
+          "velocity": 98,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": 14,
+          "velocity": 90,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": 12,
+          "velocity": 92,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": 16,
+          "velocity": 96,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 13,
+      "sectionName": "变奏 II · 浪漫流光",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1,
+      "causalNote": "属和弦稳健托底，旋律如天鹅滑翔回落中音。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "maj",
+            "bassRelPc": null,
+            "roman": "V",
+            "isBorrowed": false,
+            "tension": 0.64,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "raindrop_wave",
+          "dynamics": 0.84,
+          "pedalDepth": 0.82,
+          "pedalRefresh": true,
+          "arpDensity": null
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1.5,
+          "relSemitone": 14,
+          "velocity": 96,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": 11,
+          "velocity": 88,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": 7,
+          "velocity": 88,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 14,
+      "sectionName": "变奏 II · 浪漫流光",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.02,
+      "causalNote": "小调并行色彩再度蓄能，六度飞跃预告最终华彩。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 9,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "vi7",
+            "isBorrowed": false,
+            "tension": 0.34,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "raindrop_wave",
+          "dynamics": 0.82,
+          "pedalDepth": 0.84,
+          "pedalRefresh": true,
+          "arpDensity": 4
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 4,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "iii7",
+            "isBorrowed": false,
+            "tension": 0.42,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "raindrop_wave",
+          "dynamics": 0.8,
+          "pedalDepth": 0.82,
+          "pedalRefresh": true,
+          "arpDensity": 4
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": 9,
+          "velocity": 92,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": 12,
+          "velocity": 94,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": 11,
+          "velocity": 90,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": 16,
+          "velocity": 96,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 15,
+      "sectionName": "变奏 II · 浪漫流光",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.92,
+      "causalNote": "直指 A6 峰顶，整座施坦威音乐会大钢琴共鸣全开！",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.48,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "raindrop_wave",
+          "dynamics": 0.86,
+          "pedalDepth": 0.84,
+          "pedalRefresh": true,
+          "arpDensity": 4
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "dom7",
+            "bassRelPc": null,
+            "roman": "V7",
+            "isBorrowed": false,
+            "tension": 0.78,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "raindrop_wave",
+          "dynamics": 0.9,
+          "pedalDepth": 0.82,
+          "pedalRefresh": true,
+          "arpDensity": 4
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": 17,
+          "velocity": 100,
+          "articulation": "climax",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": 16,
+          "velocity": 96,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": 14,
+          "velocity": 98,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": 19,
+          "velocity": 104,
+          "articulation": "climax",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 16,
+      "sectionName": "变奏 III · 辉煌终章",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.04,
+      "causalNote": "辉煌终章！倍低音 D1 震动琴板，高八度阳光旋律与奔腾液金粒子交相辉映。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj",
+            "bassRelPc": null,
+            "roman": "I",
+            "isBorrowed": false,
+            "tension": 0.12,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.94,
+          "pedalDepth": 0.88,
+          "pedalRefresh": true,
+          "arpDensity": 6
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "maj",
+            "bassRelPc": null,
+            "roman": "V",
+            "isBorrowed": false,
+            "tension": 0.64,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.92,
+          "pedalDepth": 0.86,
+          "pedalRefresh": true,
+          "arpDensity": 6
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": 16,
+          "velocity": 108,
+          "articulation": "climax",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": 19,
+          "velocity": 106,
+          "articulation": "climax",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": 21,
+          "velocity": 110,
+          "articulation": "climax",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": 19,
+          "velocity": 102,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 17,
+      "sectionName": "变奏 III · 辉煌终章",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.01,
+      "causalNote": "如彩虹般从云端平稳降落，Tonnetz 光带清晰勾勒卡农经典的拓扑闭合路径。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 9,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "vi7",
+            "isBorrowed": false,
+            "tension": 0.34,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.9,
+          "pedalDepth": 0.86,
+          "pedalRefresh": true,
+          "arpDensity": 6
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 4,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "iii7",
+            "isBorrowed": false,
+            "tension": 0.42,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.86,
+          "pedalDepth": 0.84,
+          "pedalRefresh": true,
+          "arpDensity": 6
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": 16,
+          "velocity": 102,
+          "articulation": "climax",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": 14,
+          "velocity": 96,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": 12,
+          "velocity": 96,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": 11,
+          "velocity": 92,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 18,
+      "sectionName": "变奏 III · 辉煌终章",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.97,
+      "causalNote": "高潮渐入温暖收敛，半踏板平滑过滤多余的低频浊度。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.48,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.84,
+          "pedalDepth": 0.84,
+          "pedalRefresh": true,
+          "arpDensity": 6
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj",
+            "bassRelPc": 4,
+            "roman": "I/3",
+            "isBorrowed": false,
+            "tension": 0.24,
+            "tensionPhase": "resolving"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.8,
+          "pedalDepth": 0.82,
+          "pedalRefresh": true,
+          "arpDensity": 6
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": 9,
+          "velocity": 94,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": 12,
+          "velocity": 92,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": 16,
+          "velocity": 94,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": 12,
+          "velocity": 88,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 19,
+      "sectionName": "变奏 III · 辉煌终章",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.88,
+      "causalNote": "属七和弦渐慢舒缓，预示整曲步入水晶般的尾声归宿。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.48,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.78,
+          "pedalDepth": 0.82,
+          "pedalRefresh": true,
+          "arpDensity": 4
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "dom7",
+            "bassRelPc": null,
+            "roman": "V7",
+            "isBorrowed": false,
+            "tension": 0.78,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.74,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1.5,
+          "relSemitone": 9,
+          "velocity": 88,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": 12,
+          "velocity": 84,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": 14,
+          "velocity": 86,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 20,
+      "sectionName": "尾声 · 永恒归寂",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.86,
+      "causalNote": "回到明亮的 Imaj7 主中心，九天浪涌归于清澈溪流。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "Imaj7",
+            "isBorrowed": false,
+            "tension": 0.16,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.58,
+          "pedalDepth": 0.86,
+          "pedalRefresh": true,
+          "arpDensity": 6
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "relSemitone": 16,
+          "velocity": 76,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": 12,
+          "velocity": 70,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 21,
+      "sectionName": "尾声 · 永恒归寂",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.82,
+      "causalNote": "变格轻抚 IVmaj7，像给这趟几何重力旅程画上一道柔金边框。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.48,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.5,
+          "pedalDepth": 0.88,
+          "pedalRefresh": true,
+          "arpDensity": 6
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "relSemitone": 9,
+          "velocity": 68,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": 7,
+          "velocity": 62,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 22,
+      "sectionName": "尾声 · 永恒归寂",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.78,
+      "causalNote": "最后一次极轻的属七遥望，引力曲线在微光中完成最后一次起落。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "dom7",
+            "bassRelPc": null,
+            "roman": "V7",
+            "isBorrowed": false,
+            "tension": 0.78,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.44,
+          "pedalDepth": 0.86,
+          "pedalRefresh": true,
+          "arpDensity": 5
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "relSemitone": 2,
+          "velocity": 62,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": 11,
+          "velocity": 58,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 23,
+      "sectionName": "尾声 · 永恒归寂",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.72,
+      "causalNote": "完满归于 Dmaj7 中心暖金三角，余韵悠长。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "Imaj7",
+            "isBorrowed": false,
+            "tension": 0.16,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.36,
+          "pedalDepth": 0.94,
+          "pedalRefresh": true,
+          "arpDensity": 5
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1.5,
+          "relSemitone": 16,
+          "velocity": 58,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.5,
+          "duration": 2.5,
+          "relSemitone": 12,
+          "velocity": 52,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    }
+  ]
+}

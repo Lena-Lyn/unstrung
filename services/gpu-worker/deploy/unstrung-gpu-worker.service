@@ -1,0 +1,18 @@
+[Unit]
+Description=UNSTRUNG v4 GPU/CPU Compute Worker
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/unstrung/services/gpu-worker
+Environment="UNSTRUNG_WORKER_HOST=127.0.0.1"
+Environment="UNSTRUNG_WORKER_PORT=17891"
+Environment="UNSTRUNG_WORKER_DEVICE=auto"
+EnvironmentFile=-%h/.config/unstrung/gpu-worker.env
+ExecStart=%h/unstrung/services/gpu-worker/.venv/bin/unstrung-gpu-worker
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

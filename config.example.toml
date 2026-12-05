@@ -1,0 +1,175 @@
+# Unstrung (无弦) Portable Configuration Template
+# Run `python3 scripts/setup_soundfonts.py` to download an MIT-licensed General MIDI SoundFont
+# and generate a working `./config.local.toml` automatically, or copy this file manually to:
+#   - macOS:   ~/Library/Application Support/unstrung/config.toml
+#   - Linux:   ~/.config/unstrung/config.toml
+#   - Windows: %APPDATA%\unstrung\config.toml
+#   - Dev:     ./config.local.toml (gitignored)
+
+locale = "en-US" # "en-US" | "zh-CN"
+
+[server]
+bind_addr = "127.0.0.1:17888"
+osc_bind_addr = "127.0.0.1:17899" # Optional hardware controller OSC input (set "" to disable)
+
+[storage]
+data_dir = "./data"
+repertoire_seed_dir = "./assets/repertoire"
+soundbank_dir = "./assets/soundbanks"
+
+[audio]
+output_device = ""       # Empty = OS default wired output
+input_device = ""        # Empty = OS default microphone
+sample_rate = 48000
+buffer_frames = 64       # 64 (1.33 ms) | 128 (2.67 ms) | 256 (5.33 ms)
+mlock_samples = false    # Set true on high-RAM workstations to lock soundbank pages in RAM
+reverb_mix = 0.24
+
+[analog]
+# Continuous analog sensor calibration (MIDI/MPE, Gamepad, Hall-Effect HID, Force Touch, Pico+FSR)
+press_threshold = 0.14
+release_threshold = 0.08
+ribbon_active_threshold = 0.06
+axis_deadzone = 0.04
+velocity_rate_scale = 85.0
+velocity_rate_weight = 0.62
+velocity_force_weight = 0.38
+min_cc11 = 0.18
+split_hand_expression = true
+
+# Dynamic 13-instrument rack (channels 0..=12): supports SF2, SFZ, and user-owned EXS24+CAF.
+# Supported categories: keyboard | bowed_string | plucked_string | bass | woodwind | brass | percussion | synth
+# If a configured soundbank file is missing, Unstrung returns an explicit error (no silent fallback).
+[[soundbanks]]
+channel = 0
+instrument = "piano"
+name = "Concert Grand Piano"
+category = "keyboard"
+format = "sf2" # "sf2" | "sfz" | "exs24"
+path = "./assets/soundbanks/downloaded/MuseScore_General.sf2"
+program = 0
+
+[[soundbanks]]
+channel = 1
+instrument = "strings"
+name = "Orchestral Strings"
+category = "bowed_string"
+format = "sf2"
+path = "./assets/soundbanks/downloaded/MuseScore_General.sf2"
+program = 48
+
+[[soundbanks]]
+channel = 2
+instrument = "erhu"
+name = "Solo Bowed String"
+category = "bowed_string"
+format = "sf2"
+path = "./assets/soundbanks/downloaded/MuseScore_General.sf2"
+program = 110
+
+[[soundbanks]]
+channel = 3
+instrument = "guzheng"
+name = "Plucked Zither (Guzheng)"
+category = "plucked_string"
+format = "sf2"
+path = "./assets/soundbanks/downloaded/MuseScore_General.sf2"
+program = 107
+
+[[soundbanks]]
+channel = 4
+instrument = "clarinet"
+name = "Solo Clarinet"
+category = "woodwind"
+format = "sf2"
+path = "./assets/soundbanks/downloaded/MuseScore_General.sf2"
+program = 71
+
+[[soundbanks]]
+channel = 5
+instrument = "pipa"
+name = "Plucked Lute (Pipa)"
+category = "plucked_string"
+format = "sf2"
+path = "./assets/soundbanks/downloaded/MuseScore_General.sf2"
+program = 106
+
+[[soundbanks]]
+channel = 6
+instrument = "classical_guitar"
+name = "Classical Nylon Guitar"
+category = "plucked_string"
+format = "sf2"
+path = "./assets/soundbanks/downloaded/MuseScore_General.sf2"
+program = 24
+
+[[soundbanks]]
+channel = 7
+instrument = "jazz_bass"
+name = "Acoustic Upright Bass"
+category = "bass"
+format = "sf2"
+path = "./assets/soundbanks/downloaded/MuseScore_General.sf2"
+program = 32
+
+[[soundbanks]]
+channel = 8
+instrument = "flute"
+name = "Concert Flute"
+category = "woodwind"
+format = "sf2"
+path = "./assets/soundbanks/downloaded/MuseScore_General.sf2"
+program = 73
+
+[[soundbanks]]
+channel = 9
+instrument = "french_horn"
+name = "French Horn"
+category = "brass"
+format = "sf2"
+path = "./assets/soundbanks/downloaded/MuseScore_General.sf2"
+program = 60
+
+[[soundbanks]]
+channel = 10
+instrument = "harp"
+name = "Concert Harp"
+category = "plucked_string"
+format = "sf2"
+path = "./assets/soundbanks/downloaded/MuseScore_General.sf2"
+program = 46
+
+[[soundbanks]]
+channel = 11
+instrument = "electric_guitar"
+name = "Clean Electric Guitar"
+category = "plucked_string"
+format = "sf2"
+path = "./assets/soundbanks/downloaded/MuseScore_General.sf2"
+program = 27
+
+[[soundbanks]]
+channel = 12
+instrument = "koto"
+name = "13-String Koto"
+category = "plucked_string"
+format = "sf2"
+path = "./assets/soundbanks/downloaded/MuseScore_General.sf2"
+program = 107
+
+[llm]
+# Any OpenAI-compatible API: Ollama, LM Studio, vLLM, OpenRouter, or Cloud API.
+# Leave endpoint empty (or set mode = "disabled") to run strictly offline.
+mode = "disabled"          # "disabled" | "openai_compatible"
+endpoint = ""              # e.g. "http://127.0.0.1:11434/v1" or "https://api.openai.com/v1"
+model = ""                 # e.g. "qwen2.5:14b" or "gpt-4o-mini"
+api_key_env = "UNSTRUNG_LLM_API_KEY"
+timeout_ms = 60000
+disable_thinking = false   # Set true for reasoning endpoints supporting chat_template_kwargs.enable_thinking=false
+
+[gpu_worker]
+# Optional Python compute worker (local machine, LAN GPU workstation, or cloud).
+# Leave endpoint empty if not using offline humming transcription / stem separation / MARW training.
+endpoint = ""              # e.g. "http://127.0.0.1:17891"
+api_key_env = "UNSTRUNG_GPU_WORKER_KEY"
+timeout_ms = 120000

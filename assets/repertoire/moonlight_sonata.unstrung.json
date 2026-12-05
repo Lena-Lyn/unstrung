@@ -1,0 +1,5282 @@
+{
+  "schemaVersion": 4,
+  "id": "moonlight_sonata",
+  "title": "《月光奏鸣曲 · 第一乐章》",
+  "titleEn": "Moonlight Sonata (1st Mvt.)",
+  "subtitle": "贝多芬 Op.27 No.2 · C# 小调钢琴奏鸣曲（32小节）",
+  "composer": "贝多芬 / Unstrung 音乐会编配",
+  "composerEn": "Ludwig van Beethoven / Unstrung Arrangement",
+  "homeTonicPc": 1,
+  "isMinorMode": true,
+  "baseBpm": 54,
+  "beatsPerMeasure": 4,
+  "defaultArpStyle": "nocturne_sweep",
+  "defaultChannelGains": {
+    "0": 1.0
+  },
+  "difficulty": "intermediate",
+  "tags": [
+    "classical",
+    "beethoven",
+    "sonata",
+    "piano",
+    "c-sharp-minor"
+  ],
+  "durationSec": 149.6,
+  "favorite": false,
+  "source": "seed",
+  "description": "贝多芬 Op.27 No.2 第一乐章 32 小节 C# 小调音乐会编配：包含 C#->B->A->F#->G#->C# 下行低音线条、每小节 12 音三连音分解和弦、G#4-A4-G#4-F#4-G#4 附点上声部旋律、E 大调与 B 小调真实转调段落以及弱音收敛尾声。",
+  "measures": [
+    {
+      "measureIndex": 0,
+      "sectionName": "序奏 · 三连音分解和弦引入",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.94,
+      "causalNote": "左声部建立 C#m 主和弦低音，右声部以 G#3-C#4-E4 三连音分解和弦匀速推进。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "i",
+            "isBorrowed": false,
+            "tension": 0.14,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.38,
+          "pedalDepth": 0.86,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 46,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 46,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 46,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 46,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 1,
+      "sectionName": "序奏 · 三连音分解和弦引入",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.95,
+      "causalNote": "左声部低音由 C# 下行至 B（i/♭7），保持上方 G#3-C#4-E4 三连音不变形成持续低音级进。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "min",
+            "bassRelPc": 10,
+            "roman": "i/♭7",
+            "isBorrowed": false,
+            "tension": 0.34,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.4,
+          "pedalDepth": 0.84,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 46,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 46,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 46,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 46,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 2,
+      "sectionName": "序奏 · 三连音分解和弦引入",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.96,
+      "causalNote": "前半小节低音落至 VI 级 A 大调，后半小节转入拿波里六和弦 ♭II/3（D/F#）低音 F#。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 8,
+            "quality": "maj",
+            "bassRelPc": null,
+            "roman": "VI",
+            "isBorrowed": false,
+            "tension": 0.42,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.42,
+          "pedalDepth": 0.82,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 1,
+            "quality": "maj",
+            "bassRelPc": 5,
+            "roman": "♭II/3",
+            "isBorrowed": true,
+            "tension": 0.62,
+            "tensionPhase": "borrowed"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.44,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -16,
+          "velocity": 46,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -16,
+          "velocity": 46,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -16,
+          "velocity": 46,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -11,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -16,
+          "velocity": 46,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -11,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 3,
+      "sectionName": "序奏 · 三连音分解和弦引入",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.92,
+      "causalNote": "低音停留于属音 G#，前两拍为 C#m/G#，后两拍进入 G#7 导音和弦并准备主旋律切入。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "min",
+            "bassRelPc": 7,
+            "roman": "i/5",
+            "isBorrowed": false,
+            "tension": 0.55,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.44,
+          "pedalDepth": 0.78,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "dom7",
+            "bassRelPc": null,
+            "roman": "V7",
+            "isBorrowed": true,
+            "tension": 0.78,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.46,
+          "pedalDepth": 0.76,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 46,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 46,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 46,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 46,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -10,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 4,
+      "sectionName": "A 段 · 主调附点旋律呈示",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.96,
+      "causalNote": "低音回归 C# 主音，第四拍右声部以 G#4 三连音附点动机切入。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "i",
+            "isBorrowed": false,
+            "tension": 0.18,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.48,
+          "pedalDepth": 0.86,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.667,
+          "relSemitone": -5,
+          "velocity": 72,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -5,
+          "velocity": 68,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 5,
+      "sectionName": "A 段 · 主调附点旋律呈示",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.97,
+      "causalNote": "低音由 C# 下行至 B（i/♭7），上声部持续延长 G#4 并以相同附点音型延续。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "min",
+            "bassRelPc": 10,
+            "roman": "i/♭7",
+            "isBorrowed": false,
+            "tension": 0.36,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.5,
+          "pedalDepth": 0.84,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 3.0,
+          "relSemitone": -5,
+          "velocity": 76,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.667,
+          "relSemitone": -5,
+          "velocity": 72,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -5,
+          "velocity": 68,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 6,
+      "sectionName": "A 段 · 主调附点旋律呈示",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.98,
+      "causalNote": "低音落至 A 并半音转入 F#m，上声部旋律由 G#4 上行至 A4 保持两拍再重复。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 8,
+            "quality": "maj",
+            "bassRelPc": null,
+            "roman": "VI",
+            "isBorrowed": false,
+            "tension": 0.45,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.54,
+          "pedalDepth": 0.84,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "iv",
+            "isBorrowed": false,
+            "tension": 0.52,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.56,
+          "pedalDepth": 0.82,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -16,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 2.0,
+          "relSemitone": -4,
+          "velocity": 78,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -16,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -16,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 2.0,
+          "relSemitone": -4,
+          "velocity": 76,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -16,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 7,
+      "sectionName": "A 段 · 主调附点旋律呈示",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.94,
+      "causalNote": "经过 G#7 属七转回 C#m，上声部旋律呈现 G#4-F#4-G#4 级进回环。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "dom7",
+            "bassRelPc": null,
+            "roman": "V7",
+            "isBorrowed": true,
+            "tension": 0.8,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.56,
+          "pedalDepth": 0.78,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "i",
+            "isBorrowed": false,
+            "tension": 0.22,
+            "tensionPhase": "resolving"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.5,
+          "pedalDepth": 0.84,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 1.5,
+          "relSemitone": -5,
+          "velocity": 76,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": -7,
+          "velocity": 70,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -10,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 2.0,
+          "relSemitone": -5,
+          "velocity": 74,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 8,
+      "sectionName": "A 段 · E 大调转调过渡",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.97,
+      "causalNote": "和声由 C#m 转向关系大调 III 级 E 大调，上声部 E4 落定后在第四拍引入 B4 附点起音。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "i",
+            "isBorrowed": false,
+            "tension": 0.24,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.5,
+          "pedalDepth": 0.82,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 3,
+            "quality": "maj",
+            "bassRelPc": null,
+            "roman": "III",
+            "isBorrowed": false,
+            "tension": 0.32,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.52,
+          "pedalDepth": 0.84,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 2.5,
+          "relSemitone": -9,
+          "velocity": 72,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -5,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.667,
+          "relSemitone": -2,
+          "velocity": 76,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -5,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -2,
+          "velocity": 72,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 9,
+      "sectionName": "A 段 · E 大调转调过渡",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.99,
+      "causalNote": "稳定进入 E 大调（III），旋律在 B4 保持三拍后接 B4 附点推进。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 3,
+            "quality": "maj",
+            "bassRelPc": null,
+            "roman": "III",
+            "isBorrowed": false,
+            "tension": 0.28,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.56,
+          "pedalDepth": 0.84,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 3.0,
+          "relSemitone": -2,
+          "velocity": 80,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -5,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -5,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -5,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.667,
+          "relSemitone": -2,
+          "velocity": 76,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -5,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -2,
+          "velocity": 74,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 10,
+      "sectionName": "A 段 · E 大调转调过渡",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.0,
+      "causalNote": "E 大调属七和弦 B7 与 F#m7 交替，上声部奏出 C#5-B4-A4 弧形旋律线。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "iv7",
+            "isBorrowed": false,
+            "tension": 0.48,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.6,
+          "pedalDepth": 0.82,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 10,
+            "quality": "dom7",
+            "bassRelPc": null,
+            "roman": "V7/III",
+            "isBorrowed": false,
+            "tension": 0.72,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.62,
+          "pedalDepth": 0.78,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -16,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 2.0,
+          "relSemitone": 0,
+          "velocity": 82,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -16,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": -2,
+          "velocity": 78,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -10,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -4,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 1.0,
+          "relSemitone": -4,
+          "velocity": 74,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -10,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -4,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 11,
+      "sectionName": "A 段 · E 大调转调过渡",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.95,
+      "causalNote": "E 大调正格终止：B7 解决至 E 大调，上声部 G#4-F#4-E4 级进落回。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 10,
+            "quality": "dom7",
+            "bassRelPc": null,
+            "roman": "V7/III",
+            "isBorrowed": false,
+            "tension": 0.7,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.56,
+          "pedalDepth": 0.78,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 3,
+            "quality": "maj",
+            "bassRelPc": null,
+            "roman": "III",
+            "isBorrowed": false,
+            "tension": 0.28,
+            "tensionPhase": "resolving"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.5,
+          "pedalDepth": 0.84,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 1.5,
+          "relSemitone": -5,
+          "velocity": 76,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -10,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -4,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -10,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": -7,
+          "velocity": 72,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -4,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 2.0,
+          "relSemitone": -9,
+          "velocity": 70,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -5,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -5,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 12,
+      "sectionName": "B 段 · E 小调色彩转换",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.97,
+      "causalNote": "由 E 大调同主音转为 E 小调（iii），三连音变为 B3-E4-G4 构成暗色和声转折。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 3,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "iii",
+            "isBorrowed": true,
+            "tension": 0.46,
+            "tensionPhase": "borrowed"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.54,
+          "pedalDepth": 0.84,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 2.5,
+          "relSemitone": -6,
+          "velocity": 74,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -6,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -6,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -6,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.667,
+          "relSemitone": -2,
+          "velocity": 76,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -6,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -2,
+          "velocity": 72,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 13,
+      "sectionName": "B 段 · C 大调经拿波里转向 B 小调",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.0,
+      "causalNote": "进入 C 大调（B 小调的拿波里六和弦色彩），上方旋律在 C5-B4 间推进。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 11,
+            "quality": "maj",
+            "bassRelPc": null,
+            "roman": "♭I/Bm",
+            "isBorrowed": true,
+            "tension": 0.58,
+            "tensionPhase": "borrowed"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.6,
+          "pedalDepth": 0.82,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 2.0,
+          "relSemitone": -1,
+          "velocity": 80,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -6,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -6,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": -2,
+          "velocity": 76,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -6,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 1.0,
+          "relSemitone": -6,
+          "velocity": 72,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -6,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 14,
+      "sectionName": "B 段 · B 小调确立与属七张力",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.02,
+      "causalNote": "确立 B 小调（vii），接 F#7 属七和弦，旋律升至 D5 后级进至 C#5。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 10,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "vii",
+            "isBorrowed": true,
+            "tension": 0.52,
+            "tensionPhase": "borrowed"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.62,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "dom7",
+            "bassRelPc": null,
+            "roman": "V7/vii",
+            "isBorrowed": true,
+            "tension": 0.82,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.66,
+          "pedalDepth": 0.78,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 2.0,
+          "relSemitone": 1,
+          "velocity": 84,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -11,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -11,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -15,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": 0,
+          "velocity": 80,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -15,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 1.0,
+          "relSemitone": -3,
+          "velocity": 76,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 15,
+      "sectionName": "B 段 · B 小调确立与属七张力",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.99,
+      "causalNote": "B 小调稳定解决，旋律停留于 B4 后转入 E 小调下属和声准备向上模进。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 10,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "vii",
+            "isBorrowed": true,
+            "tension": 0.46,
+            "tensionPhase": "resolving"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.6,
+          "pedalDepth": 0.82,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 3,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "iv/vii",
+            "isBorrowed": true,
+            "tension": 0.54,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.58,
+          "pedalDepth": 0.82,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 2.0,
+          "relSemitone": -2,
+          "velocity": 78,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -11,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -11,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": -6,
+          "velocity": 74,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -6,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 1.0,
+          "relSemitone": -2,
+          "velocity": 76,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -6,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 16,
+      "sectionName": "B 段 · B 小调高潮展开",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.04,
+      "causalNote": "F#7 与 Bm 连续推进，右声部高音在 D5-E5-D5-C#5 间形成段落核心张力峰值。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "dom7",
+            "bassRelPc": null,
+            "roman": "V7/vii",
+            "isBorrowed": true,
+            "tension": 0.84,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.7,
+          "pedalDepth": 0.78,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 10,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "vii",
+            "isBorrowed": true,
+            "tension": 0.56,
+            "tensionPhase": "borrowed"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.72,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -15,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 1.5,
+          "relSemitone": 0,
+          "velocity": 84,
+          "articulation": "climax",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -15,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": 3,
+          "velocity": 88,
+          "articulation": "climax",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": 1,
+          "velocity": 84,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -11,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 1.0,
+          "relSemitone": 0,
+          "velocity": 80,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -11,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 17,
+      "sectionName": "B 段 · B 小调高潮展开",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.01,
+      "causalNote": "由 B 小调经 F#7 再次转向导音和声，旋律下行至 B4-A#4-F#4 收束。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 10,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "vii",
+            "isBorrowed": true,
+            "tension": 0.48,
+            "tensionPhase": "borrowed"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.66,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "dom7",
+            "bassRelPc": null,
+            "roman": "V7/vii",
+            "isBorrowed": true,
+            "tension": 0.78,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.62,
+          "pedalDepth": 0.78,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 2.0,
+          "relSemitone": -2,
+          "velocity": 80,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -11,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -14,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -11,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -15,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": -3,
+          "velocity": 74,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -15,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 1.0,
+          "relSemitone": -7,
+          "velocity": 70,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 18,
+      "sectionName": "B 段 · 回归 C# 小调属持续音",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.98,
+      "causalNote": "左声部进入长达四小节的 G# 属持续音准备，先以 C#m/G# 承接 B4 至 G#4 过渡。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "min",
+            "bassRelPc": 7,
+            "roman": "i/5",
+            "isBorrowed": false,
+            "tension": 0.64,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.58,
+          "pedalDepth": 0.84,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 2.0,
+          "relSemitone": -2,
+          "velocity": 74,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 2.0,
+          "relSemitone": -5,
+          "velocity": 70,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 19,
+      "sectionName": "B 段 · 回归 C# 小调属持续音",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.95,
+      "causalNote": "G# 属持续音上的减七与属七和声张力叠加，旋律经 F#4 滑向 E4。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "dim7",
+            "bassRelPc": 7,
+            "roman": "vii°7/V",
+            "isBorrowed": true,
+            "tension": 0.86,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.6,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "dom7",
+            "bassRelPc": null,
+            "roman": "V7",
+            "isBorrowed": true,
+            "tension": 0.88,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.56,
+          "pedalDepth": 0.78,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 1.5,
+          "relSemitone": -7,
+          "velocity": 72,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -11,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -11,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": -9,
+          "velocity": 68,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 2.0,
+          "relSemitone": -10,
+          "velocity": 66,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -10,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 20,
+      "sectionName": "过渡段 · 属持续音琶音迂回",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.93,
+      "causalNote": "G#7 属持续音上流动的上升分解琶音，引导织体回到主调音区。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "dom7",
+            "bassRelPc": null,
+            "roman": "V7",
+            "isBorrowed": true,
+            "tension": 0.8,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.5,
+          "pedalDepth": 0.84,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 56,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 54,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -10,
+          "velocity": 54,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 56,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -10,
+          "velocity": 54,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 54,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 56,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 54,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -5,
+          "velocity": 54,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -10,
+          "velocity": 56,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -5,
+          "velocity": 54,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -1,
+          "velocity": 54,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 21,
+      "sectionName": "过渡段 · 属持续音琶音迂回",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.91,
+      "causalNote": "属持续音上的分解音型由高音区逐级折返下行，连接再现部。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "dom7",
+            "bassRelPc": null,
+            "roman": "V7",
+            "isBorrowed": true,
+            "tension": 0.76,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.46,
+          "pedalDepth": 0.84,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -5,
+          "velocity": 52,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -10,
+          "velocity": 50,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 50,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 52,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -10,
+          "velocity": 50,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 50,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -10,
+          "velocity": 52,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 50,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 50,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -10,
+          "velocity": 52,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 50,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 50,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 22,
+      "sectionName": "过渡段 · 属持续音琶音迂回",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.9,
+      "causalNote": "保持 G#7 属七和声，以低音区紧凑三连音铺垫主调主题再现。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "dom7",
+            "bassRelPc": null,
+            "roman": "V7",
+            "isBorrowed": true,
+            "tension": 0.72,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.42,
+          "pedalDepth": 0.82,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 42,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 42,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 42,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -10,
+          "velocity": 42,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 42,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 42,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.667,
+          "relSemitone": -5,
+          "velocity": 66,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 42,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -10,
+          "velocity": 42,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -5,
+          "velocity": 62,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 23,
+      "sectionName": "过渡段 · 属持续音琶音迂回",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.92,
+      "causalNote": "低音 G# 准备解决至主音 C#，第四拍再次点出 G#4 附点预备音。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "min",
+            "bassRelPc": 7,
+            "roman": "i/5",
+            "isBorrowed": false,
+            "tension": 0.58,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.44,
+          "pedalDepth": 0.84,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 2.5,
+          "relSemitone": -5,
+          "velocity": 68,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 42,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 42,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 42,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 42,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 42,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 42,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.667,
+          "relSemitone": -5,
+          "velocity": 70,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 42,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 42,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -5,
+          "velocity": 66,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 24,
+      "sectionName": "再现段 · 主调主题完整回归",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.96,
+      "causalNote": "主题在主调 C#m 完整再现，低音重走 C# -> B 下行轨道。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "i",
+            "isBorrowed": false,
+            "tension": 0.18,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.52,
+          "pedalDepth": 0.86,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 3.0,
+          "relSemitone": -5,
+          "velocity": 76,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.667,
+          "relSemitone": -5,
+          "velocity": 72,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -5,
+          "velocity": 68,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 25,
+      "sectionName": "再现段 · 主调主题完整回归",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.97,
+      "causalNote": "低音下行至 B（i/♭7），上声部在 G#4 保持张力后接向 VI 级。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "min",
+            "bassRelPc": 10,
+            "roman": "i/♭7",
+            "isBorrowed": false,
+            "tension": 0.38,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.54,
+          "pedalDepth": 0.84,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 2.5,
+          "relSemitone": -5,
+          "velocity": 76,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.667,
+          "relSemitone": -5,
+          "velocity": 74,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -5,
+          "velocity": 70,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 26,
+      "sectionName": "再现段 · 主调主题完整回归",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.98,
+      "causalNote": "低音经过 VI（A）与 ♭II/3（D/F#）拿波里六和弦，旋律上扬至 A4-A4。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 8,
+            "quality": "maj",
+            "bassRelPc": null,
+            "roman": "VI",
+            "isBorrowed": false,
+            "tension": 0.46,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.58,
+          "pedalDepth": 0.84,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 1,
+            "quality": "maj",
+            "bassRelPc": 5,
+            "roman": "♭II/3",
+            "isBorrowed": true,
+            "tension": 0.64,
+            "tensionPhase": "borrowed"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.6,
+          "pedalDepth": 0.82,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -16,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 2.0,
+          "relSemitone": -4,
+          "velocity": 80,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -16,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -16,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 2.0,
+          "relSemitone": -4,
+          "velocity": 78,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -11,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -16,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -11,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 27,
+      "sectionName": "再现段 · 主调主题完整回归",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.94,
+      "causalNote": "经由下属 F#m 与属七 G#7 正格解决，旋律自 G#4 经 F#4-G#4 落回 E4。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "iv",
+            "isBorrowed": false,
+            "tension": 0.52,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.56,
+          "pedalDepth": 0.82,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "dom7",
+            "bassRelPc": null,
+            "roman": "V7",
+            "isBorrowed": true,
+            "tension": 0.8,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.54,
+          "pedalDepth": 0.78,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -16,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 1.5,
+          "relSemitone": -5,
+          "velocity": 76,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -16,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": -7,
+          "velocity": 70,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 2.0,
+          "relSemitone": -5,
+          "velocity": 72,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 45,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -10,
+          "velocity": 43,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 28,
+      "sectionName": "尾声 · 弱音下属与主调收敛",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.92,
+      "causalNote": "进入 C#m 尾声段落，低音保持 C# 持续音，下属 F#m/C# 色彩柔和收缩。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "i",
+            "isBorrowed": false,
+            "tension": 0.2,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.44,
+          "pedalDepth": 0.86,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "min",
+            "bassRelPc": 0,
+            "roman": "iv/5",
+            "isBorrowed": false,
+            "tension": 0.38,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.4,
+          "pedalDepth": 0.86,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 40,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 2.0,
+          "relSemitone": -9,
+          "velocity": 66,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 38,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 38,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 40,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 38,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 38,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -16,
+          "velocity": 40,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 2.0,
+          "relSemitone": -7,
+          "velocity": 62,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 38,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 38,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -16,
+          "velocity": 40,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 38,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 38,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 29,
+      "sectionName": "尾声 · 弱音下属与主调收敛",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.89,
+      "causalNote": "经过 ii°7 与 G#7 弱音属解决，力度渐弱至极弱。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 2,
+            "quality": "m7b5",
+            "bassRelPc": null,
+            "roman": "iiø7",
+            "isBorrowed": false,
+            "tension": 0.55,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.36,
+          "pedalDepth": 0.84,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "dom7",
+            "bassRelPc": null,
+            "roman": "V7",
+            "isBorrowed": true,
+            "tension": 0.7,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.32,
+          "pedalDepth": 0.82,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -16,
+          "velocity": 38,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 2.0,
+          "relSemitone": -9,
+          "velocity": 60,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -10,
+          "velocity": 36,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 36,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -16,
+          "velocity": 38,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -10,
+          "velocity": 36,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 36,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 38,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 2.0,
+          "relSemitone": -10,
+          "velocity": 56,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 36,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -7,
+          "velocity": 36,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 38,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -13,
+          "velocity": 36,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -10,
+          "velocity": 36,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 30,
+      "sectionName": "尾声 · 弱音下属与主调收敛",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.86,
+      "causalNote": "回归 C#m 主和弦，左声部低音与三连音缓缓平息，准备最终终止。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "i",
+            "isBorrowed": false,
+            "tension": 0.14,
+            "tensionPhase": "resolving"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.28,
+          "pedalDepth": 0.9,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 36,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 2.0,
+          "relSemitone": -12,
+          "velocity": 54,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 34,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 34,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 36,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 34,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 34,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 36,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 2.0,
+          "relSemitone": -9,
+          "velocity": 50,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 34,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 34,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.0,
+          "duration": 0.333,
+          "relSemitone": -17,
+          "velocity": 36,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.333,
+          "duration": 0.333,
+          "relSemitone": -12,
+          "velocity": 34,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 3.667,
+          "duration": 0.333,
+          "relSemitone": -9,
+          "velocity": 34,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 31,
+      "sectionName": "尾声 · 弱音下属与主调收敛",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.82,
+      "causalNote": "最终终止于纯净 C#m 主和弦，速度渐慢至 0.82x 并保留长踏板共鸣。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "i",
+            "isBorrowed": false,
+            "tension": 0.08,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "nocturne_sweep",
+          "dynamics": 0.24,
+          "pedalDepth": 0.92,
+          "pedalRefresh": true,
+          "arpDensity": 12,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 4.0,
+          "relSemitone": -12,
+          "velocity": 50,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 4.0,
+          "relSemitone": -5,
+          "velocity": 52,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 4.0,
+          "relSemitone": 0,
+          "velocity": 54,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    }
+  ]
+}

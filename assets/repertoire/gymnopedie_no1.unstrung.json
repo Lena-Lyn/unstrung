@@ -1,0 +1,1667 @@
+{
+  "schemaVersion": 4,
+  "id": "gymnopedie_no1",
+  "title": "《裸体歌舞第 1 号》",
+  "titleEn": "Gymnopédie No. 1",
+  "subtitle": "萨蒂 · D 大调三拍子钢琴独奏（32小节）",
+  "composer": "埃里克·萨蒂 / Unstrung 原谱编配",
+  "composerEn": "Erik Satie / Unstrung Arrangement",
+  "homeTonicPc": 2,
+  "isMinorMode": false,
+  "baseBpm": 72,
+  "beatsPerMeasure": 3,
+  "defaultArpStyle": "lyrical_roll",
+  "defaultChannelGains": {
+    "0": 1.0
+  },
+  "difficulty": "beginner",
+  "tags": [
+    "classical",
+    "satie",
+    "waltz",
+    "piano",
+    "d-major"
+  ],
+  "durationSec": 82.9,
+  "favorite": false,
+  "source": "seed",
+  "description": "萨蒂《裸体歌舞第 1 号》32 小节 D 大调纯钢琴编配：包含标志性 Gmaj7 与 Dmaj7 交替三拍子伴奏、F#5-A5-G5-F#5-C#5-B4-C#5-D5-A4 原谱主旋律、F#m -> Bm -> Em -> D 小调化展开段落以及平静主调尾声。",
+  "measures": [
+    {
+      "measureIndex": 0,
+      "sectionName": "序奏 · Gmaj7-Dmaj7 交替和声引子",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.96,
+      "causalNote": "左声部确立 Gmaj7（IVmaj7）低音根音，第二拍轻奏三拍子内声部和弦柱式。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.28,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.4,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 1.0,
+          "duration": 1.5,
+          "relSemitone": -15,
+          "velocity": 42,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 1.5,
+          "relSemitone": -12,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 1.5,
+          "relSemitone": -8,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 1,
+      "sectionName": "序奏 · Gmaj7-Dmaj7 交替和声引子",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.96,
+      "causalNote": "和声交替回落至 Dmaj7（Imaj7）主七和弦，建立稳定的 3/4 节拍律动。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "Imaj7",
+            "isBorrowed": false,
+            "tension": 0.14,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.38,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 1.0,
+          "duration": 1.5,
+          "relSemitone": -17,
+          "velocity": 40,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 1.5,
+          "relSemitone": -13,
+          "velocity": 42,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 1.5,
+          "relSemitone": -8,
+          "velocity": 42,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 2,
+      "sectionName": "序奏 · Gmaj7-Dmaj7 交替和声引子",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.97,
+      "causalNote": "再次转向 IVmaj7（Gmaj7），保持均匀的节奏间隔与半踏板共鸣。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.28,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.4,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 1.0,
+          "duration": 1.5,
+          "relSemitone": -15,
+          "velocity": 42,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 1.5,
+          "relSemitone": -12,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 1.5,
+          "relSemitone": -8,
+          "velocity": 44,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 3,
+      "sectionName": "序奏 · Gmaj7-Dmaj7 交替和声引子",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.95,
+      "causalNote": "回到 Imaj7（Dmaj7）主和弦，为第五小节上声部主旋律留出声部空间。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "Imaj7",
+            "isBorrowed": false,
+            "tension": 0.14,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.38,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 1.0,
+          "duration": 1.5,
+          "relSemitone": -17,
+          "velocity": 40,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 1.5,
+          "relSemitone": -13,
+          "velocity": 42,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 1.5,
+          "relSemitone": -8,
+          "velocity": 42,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 4,
+      "sectionName": "A 段 · 主题旋律呈示",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.98,
+      "causalNote": "在 Gmaj7 伴奏上，右声部于第二拍切入 F#5-A5 上行三度起音。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.3,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.46,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 1.0,
+          "duration": 1.0,
+          "relSemitone": 4,
+          "velocity": 66,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": 7,
+          "velocity": 70,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 5,
+      "sectionName": "A 段 · 主题旋律呈示",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.98,
+      "causalNote": "Dmaj7 和声承接，旋律奏出标志性 G5-F#5-C#5 级进与四度跳进下行。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "Imaj7",
+            "isBorrowed": false,
+            "tension": 0.18,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.48,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 1.0,
+          "relSemitone": 5,
+          "velocity": 72,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 1.0,
+          "relSemitone": 4,
+          "velocity": 68,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": -1,
+          "velocity": 64,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 6,
+      "sectionName": "A 段 · 主题旋律呈示",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.99,
+      "causalNote": "Gmaj7 上方延续 B4-C#5-D5 平缓上行级进。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.28,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.46,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 1.0,
+          "relSemitone": -3,
+          "velocity": 62,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 1.0,
+          "relSemitone": -1,
+          "velocity": 64,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": 0,
+          "velocity": 66,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 7,
+      "sectionName": "A 段 · 主题旋律呈示",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.96,
+      "causalNote": "回落至 Dmaj7 主和弦，长音 A4 延留三拍形成平静的句中停顿。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "Imaj7",
+            "isBorrowed": false,
+            "tension": 0.14,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.44,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 3.0,
+          "relSemitone": -5,
+          "velocity": 62,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 8,
+      "sectionName": "A 段 · 主题旋律呈示",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.97,
+      "causalNote": "Gmaj7 上持续 F#4 三拍长音，突出大七度音程色彩。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.26,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.42,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 3.0,
+          "relSemitone": -8,
+          "velocity": 58,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 9,
+      "sectionName": "A 段 · 主题旋律呈示",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.97,
+      "causalNote": "Dmaj7 上维持 F#4 长音，与内声部大七度形成纯净共鸣。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "Imaj7",
+            "isBorrowed": false,
+            "tension": 0.16,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.4,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 3.0,
+          "relSemitone": -8,
+          "velocity": 56,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 10,
+      "sectionName": "A 段 · 主题旋律呈示",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.96,
+      "causalNote": "再次转向 Gmaj7 保持 F#4 延留，延续萨蒂式极简静置感。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.26,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.4,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 3.0,
+          "relSemitone": -8,
+          "velocity": 54,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 11,
+      "sectionName": "A 段 · 主题旋律呈示",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.94,
+      "causalNote": "回到 Dmaj7 并微缓停顿，第三拍轻点 A4 预备第二乐句重现。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "Imaj7",
+            "isBorrowed": false,
+            "tension": 0.14,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.4,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 2.0,
+          "relSemitone": -8,
+          "velocity": 54,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": -5,
+          "velocity": 56,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 12,
+      "sectionName": "A' 段 · 第二乐句重复",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.99,
+      "causalNote": "重现 Gmaj7 上的 F#5-A5 上行起音，声区明亮度略微增强。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.3,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.5,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 1.0,
+          "duration": 1.0,
+          "relSemitone": 4,
+          "velocity": 70,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": 7,
+          "velocity": 74,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 13,
+      "sectionName": "A' 段 · 第二乐句重复",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 1.0,
+      "causalNote": "Dmaj7 上方重现 G5-F#5-C#5 标志性旋律线。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "Imaj7",
+            "isBorrowed": false,
+            "tension": 0.18,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.5,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 1.0,
+          "relSemitone": 5,
+          "velocity": 74,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 1.0,
+          "relSemitone": 4,
+          "velocity": 70,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": -1,
+          "velocity": 66,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 14,
+      "sectionName": "A' 段 · 第二乐句重复",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 1.0,
+      "causalNote": "Gmaj7 上方接 B4-C#5-D5 上行。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.28,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.48,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 1.0,
+          "relSemitone": -3,
+          "velocity": 64,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 1.0,
+          "relSemitone": -1,
+          "velocity": 66,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": 0,
+          "velocity": 68,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 15,
+      "sectionName": "A' 段 · 第二乐句重复",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.96,
+      "causalNote": "落定于 Dmaj7 长音 A4，随后转入小调色调后半段。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "Imaj7",
+            "isBorrowed": false,
+            "tension": 0.16,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.46,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 3.0,
+          "relSemitone": -5,
+          "velocity": 64,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 16,
+      "sectionName": "B 段 · 小调化展开 (F#m-Bm-Em-D)",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.99,
+      "causalNote": "和声转入关系小调三音和弦 iii（F#m），旋律在 C#5 长音上建立小调对比。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 4,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "iii",
+            "isBorrowed": false,
+            "tension": 0.4,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.52,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 3.0,
+          "relSemitone": -1,
+          "velocity": 70,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 17,
+      "sectionName": "B 段 · 小调化展开 (F#m-Bm-Em-D)",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 1.0,
+      "causalNote": "进入 vi（Bm），右声部高音上行至 F#5 再级进至 E5。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 9,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "vi",
+            "isBorrowed": false,
+            "tension": 0.44,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.54,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 2.0,
+          "relSemitone": 4,
+          "velocity": 74,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": 2,
+          "velocity": 70,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 18,
+      "sectionName": "B 段 · 小调化展开 (F#m-Bm-Em-D)",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 1.0,
+      "causalNote": "进入 ii7（Em7），旋律沿 D5-C#5-B4 小调音阶下行。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 2,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "ii7",
+            "isBorrowed": false,
+            "tension": 0.46,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.52,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 1.0,
+          "relSemitone": 0,
+          "velocity": 70,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 1.0,
+          "relSemitone": -1,
+          "velocity": 66,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": -3,
+          "velocity": 64,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 19,
+      "sectionName": "B 段 · 小调化展开 (F#m-Bm-Em-D)",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.97,
+      "causalNote": "由 Em 进入主和弦 D（I），A4 延留三拍形成半程收束。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj",
+            "bassRelPc": null,
+            "roman": "I",
+            "isBorrowed": false,
+            "tension": 0.22,
+            "tensionPhase": "resolving"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.48,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 3.0,
+          "relSemitone": -5,
+          "velocity": 64,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 20,
+      "sectionName": "B 段 · 小调化展开 (F#m-Bm-Em-D)",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 1.0,
+      "causalNote": "再次由 F#m 起步，旋律 A4-B4-C#5 缓缓上行。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 4,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "iii",
+            "isBorrowed": false,
+            "tension": 0.42,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.52,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 1.0,
+          "relSemitone": -5,
+          "velocity": 64,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 1.0,
+          "relSemitone": -3,
+          "velocity": 68,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": -1,
+          "velocity": 72,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 21,
+      "sectionName": "B 段 · 小调化展开 (F#m-Bm-Em-D)",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 1.02,
+      "causalNote": "进行至 Bm7，旋律到达 D5 后稍作回落至 C#5。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 9,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "vi7",
+            "isBorrowed": false,
+            "tension": 0.46,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.56,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 2.0,
+          "relSemitone": 0,
+          "velocity": 74,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": -1,
+          "velocity": 70,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 22,
+      "sectionName": "B 段 · 小调化展开 (F#m-Bm-Em-D)",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 1.03,
+      "causalNote": "Em 和声上旋律进一步攀升 E5-F#5-G5，达到中段最高音。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 2,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "ii",
+            "isBorrowed": false,
+            "tension": 0.54,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.6,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 1.0,
+          "relSemitone": 2,
+          "velocity": 74,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 1.0,
+          "relSemitone": 4,
+          "velocity": 78,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": 5,
+          "velocity": 80,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 23,
+      "sectionName": "B 段 · 小调化展开 (F#m-Bm-Em-D)",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.96,
+      "causalNote": "属和弦 A7sus4 柔和化解张力，E5 下行至 D5。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "dom7sus4",
+            "bassRelPc": null,
+            "roman": "V7sus4",
+            "isBorrowed": false,
+            "tension": 0.58,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.54,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 2.0,
+          "relSemitone": 2,
+          "velocity": 74,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": 0,
+          "velocity": 68,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 24,
+      "sectionName": "B 段 · 小调化展开 (F#m-Bm-Em-D)",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.98,
+      "causalNote": "小调色彩再强化：F#m 上方奏出 C#5-B4-A4 级进下行。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 4,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "iii",
+            "isBorrowed": false,
+            "tension": 0.44,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.52,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 1.5,
+          "relSemitone": -1,
+          "velocity": 72,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": -3,
+          "velocity": 66,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": -5,
+          "velocity": 64,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 25,
+      "sectionName": "B 段 · 小调化展开 (F#m-Bm-Em-D)",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.97,
+      "causalNote": "Bm 接续上行 B4-D5-F#5 分解轮廓。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 9,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "vi",
+            "isBorrowed": false,
+            "tension": 0.42,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.5,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 1.0,
+          "relSemitone": -3,
+          "velocity": 64,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 1.0,
+          "relSemitone": 0,
+          "velocity": 68,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": 4,
+          "velocity": 72,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 26,
+      "sectionName": "B 段 · 小调化展开 (F#m-Bm-Em-D)",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.95,
+      "causalNote": "Em 和声上旋律以 G5-F#5-E5 平滑回落。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 2,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "ii",
+            "isBorrowed": false,
+            "tension": 0.46,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.48,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 1.0,
+          "relSemitone": 5,
+          "velocity": 72,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 1.0,
+          "relSemitone": 4,
+          "velocity": 68,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": 2,
+          "velocity": 64,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 27,
+      "sectionName": "B 段 · 小调化展开 (F#m-Bm-Em-D)",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.93,
+      "causalNote": "以同主音小调借用和弦 Dm（i）与 A7 过渡回大调主调，速度微缓。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 1.5,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "min",
+            "bassRelPc": null,
+            "roman": "i",
+            "isBorrowed": true,
+            "tension": 0.52,
+            "tensionPhase": "borrowed"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.46,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        },
+        {
+          "beat": 1.5,
+          "duration": 1.5,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "dom7",
+            "bassRelPc": null,
+            "roman": "V7",
+            "isBorrowed": false,
+            "tension": 0.6,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.44,
+          "pedalDepth": 0.78,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 2.0,
+          "relSemitone": 3,
+          "velocity": 66,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": 2,
+          "velocity": 60,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 28,
+      "sectionName": "尾声 · 主题回归与主调收敛",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.94,
+      "causalNote": "回归标志性 Gmaj7 伴奏和声与 F#5-A5 主题起音，动态减弱。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.26,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.42,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 1.0,
+          "duration": 1.0,
+          "relSemitone": 4,
+          "velocity": 62,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": 7,
+          "velocity": 64,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 29,
+      "sectionName": "尾声 · 主题回归与主调收敛",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.92,
+      "causalNote": "Dmaj7 上方重现 G5-F#5-C#5 结尾动机。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "Imaj7",
+            "isBorrowed": false,
+            "tension": 0.16,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.4,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 1.0,
+          "relSemitone": 5,
+          "velocity": 64,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 1.0,
+          "relSemitone": 4,
+          "velocity": 60,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": -1,
+          "velocity": 56,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 30,
+      "sectionName": "尾声 · 主题回归与主调收敛",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.89,
+      "causalNote": "最后一次经过 Gmaj7 停驻，旋律 B4-C#5-D5 指向主音。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.24,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.36,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 1.0,
+          "relSemitone": -3,
+          "velocity": 54,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 1.0,
+          "duration": 1.0,
+          "relSemitone": -1,
+          "velocity": 54,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 2.0,
+          "duration": 1.0,
+          "relSemitone": 0,
+          "velocity": 56,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    },
+    {
+      "measureIndex": 31,
+      "sectionName": "尾声 · 主题回归与主调收敛",
+      "beatsPerMeasure": 3,
+      "rubatoFactor": 0.84,
+      "causalNote": "安静终止于纯净 Dmaj7（Imaj7）主七和弦，保持长踏板自然消退。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 3,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "Imaj7",
+            "isBorrowed": false,
+            "tension": 0.08,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.3,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 0
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0.0,
+          "duration": 3.0,
+          "relSemitone": -5,
+          "velocity": 52,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        },
+        {
+          "beat": 0.0,
+          "duration": 3.0,
+          "relSemitone": 0,
+          "velocity": 56,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 0
+        }
+      ]
+    }
+  ]
+}

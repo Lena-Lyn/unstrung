@@ -1,0 +1,40 @@
+[package]
+name = "unstrung-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "unstrung-engine"
+path = "src/main.rs"
+
+[dependencies]
+unstrung-protocol.workspace = true
+unstrung-theory.workspace = true
+unstrung-audio.workspace = true
+unstrung-conductor.workspace = true
+unstrung-providers.workspace = true
+axum.workspace = true
+tokio.workspace = true
+tower-http.workspace = true
+futures-util.workspace = true
+parking_lot.workspace = true
+rosc.workspace = true
+midir.workspace = true
+gilrs.workspace = true
+hidapi.workspace = true
+base64.workspace = true
+uuid.workspace = true
+chrono.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+[dev-dependencies]
+reqwest.workspace = true
+hound.workspace = true
+
+[lints]
+workspace = true

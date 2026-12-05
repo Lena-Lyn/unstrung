@@ -1,0 +1,15 @@
+[package]
+name = "unstrung-theory"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+unstrung-protocol.workspace = true
+midly.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

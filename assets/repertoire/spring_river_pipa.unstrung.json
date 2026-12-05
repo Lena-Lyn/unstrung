@@ -1,0 +1,3319 @@
+{
+  "schemaVersion": 4,
+  "id": "spring_river_pipa",
+  "title": "《春江花月夜》",
+  "titleEn": "Moonlit Night on the Spring River",
+  "subtitle": "中国古曲 · 琵琶、古筝与长笛合奏（32小节）",
+  "composer": "中国古曲（柳尧章/丘鹤俦整理）/ Unstrung 民乐合奏编配",
+  "composerEn": "Traditional Chinese Classical / Unstrung Ensemble Arrangement",
+  "homeTonicPc": 0,
+  "isMinorMode": false,
+  "baseBpm": 70,
+  "beatsPerMeasure": 4,
+  "defaultArpStyle": "lyrical_roll",
+  "difficulty": "intermediate",
+  "tags": [
+    "chinese",
+    "pipa",
+    "guzheng",
+    "flute",
+    "pentatonic",
+    "c-major",
+    "traditional"
+  ],
+  "durationSec": 112.7,
+  "favorite": false,
+  "source": "seed",
+  "defaultChannelGains": {
+    "5": 0.92,
+    "3": 0.75,
+    "8": 0.72
+  },
+  "description": "32 小节 C 大调中国五声音阶（C-D-E-G-A）传统民乐合奏编配：古筝（Ch 3）演奏全部五声和弦分解伴奏，琵琶（Ch 5）在 G3–A5 音域主奏全曲换头合尾主题，长笛（Ch 8）在 C5–C6 与 G4–A5 区间与琵琶交替对答，第 20–25 小节以高密度弹拨与速度推进构成合奏高潮，第 28–31 小节逐步减速收束。",
+  "measures": [
+    {
+      "measureIndex": 0,
+      "sectionName": "引子 · 琵琶散起与古筝五声分解",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.86,
+      "causalNote": "古筝（Ch 3）奏出 Csus2 主和弦分解，琵琶（Ch 5）自低音 G3-C4-D4-E4 逐音弹起。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "sus2",
+            "bassRelPc": null,
+            "roman": "Isus2",
+            "isBorrowed": false,
+            "tension": 0.14,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.44,
+          "pedalDepth": 0.78,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": -17,
+          "velocity": 68,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": -12,
+          "velocity": 70,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": -10,
+          "velocity": 72,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": -8,
+          "velocity": 74,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        }
+      ]
+    },
+    {
+      "measureIndex": 1,
+      "sectionName": "引子 · 琵琶散起与古筝五声分解",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.9,
+      "causalNote": "和声转至 Gsus4，琵琶继续上行至 G4-A4-C5 并保持主音长音。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "sus4",
+            "bassRelPc": null,
+            "roman": "Vsus4",
+            "isBorrowed": false,
+            "tension": 0.28,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.46,
+          "pedalDepth": 0.76,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": -5,
+          "velocity": 76,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": -3,
+          "velocity": 78,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": 0,
+          "velocity": 80,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        }
+      ]
+    },
+    {
+      "measureIndex": 2,
+      "sectionName": "引子 · 琵琶散起与古筝五声分解",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.92,
+      "causalNote": "古筝轮奏 Am7 与 Em7，琵琶自 D5-C5-A4-G4 沿五声音阶回落。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 9,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "vi7",
+            "isBorrowed": false,
+            "tension": 0.3,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.48,
+          "pedalDepth": 0.76,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 4,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "iii7",
+            "isBorrowed": false,
+            "tension": 0.32,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.48,
+          "pedalDepth": 0.76,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": 2,
+          "velocity": 78,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": 0,
+          "velocity": 74,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": -3,
+          "velocity": 72,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": -5,
+          "velocity": 70,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": -8,
+          "velocity": 68,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        }
+      ]
+    },
+    {
+      "measureIndex": 3,
+      "sectionName": "引子 · 琵琶散起与古筝五声分解",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.9,
+      "causalNote": "琵琶在 D4-C4-A3 停于 G3 后，长笛（Ch 8）于第 3 拍以 G4-C5 引导主段。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "add9",
+            "bassRelPc": null,
+            "roman": "IVadd9",
+            "isBorrowed": false,
+            "tension": 0.36,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.46,
+          "pedalDepth": 0.76,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "sus4",
+            "bassRelPc": null,
+            "roman": "Vsus4",
+            "isBorrowed": false,
+            "tension": 0.44,
+            "tensionPhase": "resolving"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.44,
+          "pedalDepth": 0.76,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": -10,
+          "velocity": 68,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": -12,
+          "velocity": 66,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": -15,
+          "velocity": 64,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": -17,
+          "velocity": 66,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2.5,
+          "duration": 0.5,
+          "relSemitone": -5,
+          "velocity": 58,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": 0,
+          "velocity": 64,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        }
+      ]
+    },
+    {
+      "measureIndex": 4,
+      "sectionName": "一段 · 主题呈示与换头合尾",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.94,
+      "causalNote": "琵琶（Ch 5）奏出主题核心动机 E4-G4-A4-C5，古筝（Ch 3）以 Cmaj6 和弦温和托底。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj6",
+            "bassRelPc": null,
+            "roman": "I6",
+            "isBorrowed": false,
+            "tension": 0.16,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.5,
+          "pedalDepth": 0.76,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": -8,
+          "velocity": 76,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": -5,
+          "velocity": 74,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": -3,
+          "velocity": 78,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 1.5,
+          "relSemitone": 0,
+          "velocity": 82,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 3.5,
+          "duration": 0.5,
+          "relSemitone": -3,
+          "velocity": 74,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        }
+      ]
+    },
+    {
+      "measureIndex": 5,
+      "sectionName": "一段 · 主题呈示与换头合尾",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.96,
+      "causalNote": "和声经 Am7 转至 Em7，琵琶自 A4-G4-E4-G4 演奏后，长笛在高八度同步接应。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 9,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "vi7",
+            "isBorrowed": false,
+            "tension": 0.28,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.52,
+          "pedalDepth": 0.74,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 4,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "iii7",
+            "isBorrowed": false,
+            "tension": 0.34,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.52,
+          "pedalDepth": 0.74,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": -5,
+          "velocity": 76,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": -8,
+          "velocity": 72,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": -5,
+          "velocity": 74,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": 7,
+          "velocity": 66,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": -10,
+          "velocity": 70,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": 4,
+          "velocity": 64,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 8
+        }
+      ]
+    },
+    {
+      "measureIndex": 6,
+      "sectionName": "一段 · 主题呈示与换头合尾",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.98,
+      "causalNote": "琵琶演奏经典合尾下行句 D4-E4-G4-E4-D4-C4，古筝转向 Fadd9 与 C/E。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "add9",
+            "bassRelPc": null,
+            "roman": "IVadd9",
+            "isBorrowed": false,
+            "tension": 0.38,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.54,
+          "pedalDepth": 0.74,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj",
+            "bassRelPc": 4,
+            "roman": "I/3",
+            "isBorrowed": false,
+            "tension": 0.22,
+            "tensionPhase": "resolving"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.5,
+          "pedalDepth": 0.74,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 0.5,
+          "relSemitone": -10,
+          "velocity": 72,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 0.5,
+          "duration": 0.5,
+          "relSemitone": -8,
+          "velocity": 74,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": -5,
+          "velocity": 76,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": -8,
+          "velocity": 72,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": -10,
+          "velocity": 70,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": -12,
+          "velocity": 68,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        }
+      ]
+    },
+    {
+      "measureIndex": 7,
+      "sectionName": "一段 · 主题呈示与换头合尾",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.92,
+      "causalNote": "琵琶完成 A3-C4-D4-E4-D4-C4-A3-G3 低音收束与首尾衔接，长笛以 G4-A4-C5 接续下一句。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 2,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "ii7",
+            "isBorrowed": false,
+            "tension": 0.42,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.5,
+          "pedalDepth": 0.74,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "sus4",
+            "bassRelPc": null,
+            "roman": "Vsus4",
+            "isBorrowed": false,
+            "tension": 0.48,
+            "tensionPhase": "resolving"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.48,
+          "pedalDepth": 0.76,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 0.5,
+          "relSemitone": -15,
+          "velocity": 66,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 0.5,
+          "duration": 0.5,
+          "relSemitone": -12,
+          "velocity": 68,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": -10,
+          "velocity": 70,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": -8,
+          "velocity": 72,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 0.5,
+          "relSemitone": -10,
+          "velocity": 68,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2.5,
+          "duration": 0.5,
+          "relSemitone": -12,
+          "velocity": 66,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2.5,
+          "duration": 0.5,
+          "relSemitone": -5,
+          "velocity": 62,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": -17,
+          "velocity": 68,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": -3,
+          "velocity": 66,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        }
+      ]
+    },
+    {
+      "measureIndex": 8,
+      "sectionName": "一段 · 主题换头展开",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.96,
+      "causalNote": "长笛主奏高位 C5-D5-E5 换头新句，琵琶以中音区切分八分音符呼应。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "sus2",
+            "bassRelPc": null,
+            "roman": "Isus2",
+            "isBorrowed": false,
+            "tension": 0.2,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.52,
+          "pedalDepth": 0.76,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": 0,
+          "velocity": 72,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": -5,
+          "velocity": 70,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": 2,
+          "velocity": 74,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": -8,
+          "velocity": 68,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 1.5,
+          "relSemitone": 4,
+          "velocity": 78,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": -5,
+          "velocity": 72,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 3.5,
+          "duration": 0.5,
+          "relSemitone": 2,
+          "velocity": 72,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 8
+        }
+      ]
+    },
+    {
+      "measureIndex": 9,
+      "sectionName": "一段 · 主题换头展开",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.98,
+      "causalNote": "和声经 Am7 转至 Fmaj7，琵琶上行至 G5-A5 展示高音弹拨音色，长笛持 G5 和声。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 9,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "vi7",
+            "isBorrowed": false,
+            "tension": 0.34,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.54,
+          "pedalDepth": 0.74,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.4,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.56,
+          "pedalDepth": 0.74,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 0.5,
+          "relSemitone": 0,
+          "velocity": 76,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 0,
+          "duration": 2,
+          "relSemitone": 0,
+          "velocity": 68,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 0.5,
+          "duration": 0.5,
+          "relSemitone": 2,
+          "velocity": 78,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": 4,
+          "velocity": 82,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": 7,
+          "velocity": 84,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": 4,
+          "velocity": 70,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": 9,
+          "velocity": 86,
+          "articulation": "climax",
+          "midiOverride": null,
+          "channel": 5
+        }
+      ]
+    },
+    {
+      "measureIndex": 10,
+      "sectionName": "一段 · 主题换头展开",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.96,
+      "causalNote": "琵琶与长笛同步沿 G5-E5-D5-C5 回落至合尾标准音型。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 4,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "iii7",
+            "isBorrowed": false,
+            "tension": 0.36,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.54,
+          "pedalDepth": 0.74,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 9,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "vi7",
+            "isBorrowed": false,
+            "tension": 0.32,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.52,
+          "pedalDepth": 0.74,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": 7,
+          "velocity": 82,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 0,
+          "duration": 1.5,
+          "relSemitone": 2,
+          "velocity": 68,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": 4,
+          "velocity": 76,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": 2,
+          "velocity": 74,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": 0,
+          "velocity": 64,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": 0,
+          "velocity": 74,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": -3,
+          "velocity": 62,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": -3,
+          "velocity": 72,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        }
+      ]
+    },
+    {
+      "measureIndex": 11,
+      "sectionName": "一段 · 合尾归属收束",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.9,
+      "causalNote": "琵琶在 Gsus4-C6 上完成第一段合尾（G4-E4-D4-C4），速度略微收束。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "sus4",
+            "bassRelPc": null,
+            "roman": "Vsus4",
+            "isBorrowed": false,
+            "tension": 0.44,
+            "tensionPhase": "resolving"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.5,
+          "pedalDepth": 0.76,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj6",
+            "bassRelPc": null,
+            "roman": "I6",
+            "isBorrowed": false,
+            "tension": 0.16,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.48,
+          "pedalDepth": 0.78,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 0.5,
+          "relSemitone": -5,
+          "velocity": 72,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 0.5,
+          "duration": 0.5,
+          "relSemitone": -8,
+          "velocity": 70,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": -10,
+          "velocity": 68,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": -12,
+          "velocity": 70,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        }
+      ]
+    },
+    {
+      "measureIndex": 12,
+      "sectionName": "二段 · 琵琶长笛交替竞奏",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.0,
+      "causalNote": "进入二段对答：琵琶在前两拍奏出跃动的五声短句，长笛在后两拍以高音区应答。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj6",
+            "bassRelPc": null,
+            "roman": "I6",
+            "isBorrowed": false,
+            "tension": 0.22,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.56,
+          "pedalDepth": 0.68,
+          "pedalRefresh": true,
+          "arpDensity": 8,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 0.5,
+          "relSemitone": -12,
+          "velocity": 76,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 0.5,
+          "duration": 0.5,
+          "relSemitone": -8,
+          "velocity": 78,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": -5,
+          "velocity": 80,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": -3,
+          "velocity": 76,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 0.5,
+          "relSemitone": 12,
+          "velocity": 70,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 2.5,
+          "duration": 0.5,
+          "relSemitone": 9,
+          "velocity": 68,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": 7,
+          "velocity": 70,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        }
+      ]
+    },
+    {
+      "measureIndex": 13,
+      "sectionName": "二段 · 琵琶长笛交替竞奏",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.02,
+      "causalNote": "和声转至 Dm7 与 G7sus4，琵琶继续在中低音区弹拨切分音型，长笛长音衔接。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 2,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "ii7",
+            "isBorrowed": false,
+            "tension": 0.4,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.58,
+          "pedalDepth": 0.66,
+          "pedalRefresh": true,
+          "arpDensity": 8,
+          "channel": 3
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "dom7sus4",
+            "bassRelPc": null,
+            "roman": "V7sus4",
+            "isBorrowed": false,
+            "tension": 0.48,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.6,
+          "pedalDepth": 0.66,
+          "pedalRefresh": true,
+          "arpDensity": 8,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 0.5,
+          "relSemitone": -10,
+          "velocity": 76,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 0.5,
+          "duration": 0.5,
+          "relSemitone": -5,
+          "velocity": 78,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": -3,
+          "velocity": 80,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": -5,
+          "velocity": 76,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": 4,
+          "velocity": 68,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 3,
+          "duration": 0.5,
+          "relSemitone": 2,
+          "velocity": 66,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 3.5,
+          "duration": 0.5,
+          "relSemitone": 4,
+          "velocity": 68,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 8
+        }
+      ]
+    },
+    {
+      "measureIndex": 14,
+      "sectionName": "二段 · 琵琶长笛交替竞奏",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.04,
+      "causalNote": "和声经 Fadd9 转向 Am7，琵琶奏出四音一组轮指式动机，长笛在高音 G5-A5 回应。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "add9",
+            "bassRelPc": null,
+            "roman": "IVadd9",
+            "isBorrowed": false,
+            "tension": 0.46,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.62,
+          "pedalDepth": 0.64,
+          "pedalRefresh": true,
+          "arpDensity": 8,
+          "channel": 3
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 9,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "vi7",
+            "isBorrowed": false,
+            "tension": 0.42,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.62,
+          "pedalDepth": 0.64,
+          "pedalRefresh": true,
+          "arpDensity": 8,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 0.5,
+          "relSemitone": -3,
+          "velocity": 80,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 0.5,
+          "duration": 0.5,
+          "relSemitone": 0,
+          "velocity": 82,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": 2,
+          "velocity": 84,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": 4,
+          "velocity": 82,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": 7,
+          "velocity": 72,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": 9,
+          "velocity": 74,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        }
+      ]
+    },
+    {
+      "measureIndex": 15,
+      "sectionName": "二段 · 琵琶长笛交替竞奏",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.0,
+      "causalNote": "两件乐器合奏下行合尾句 G5-E5-D5-C5-A4-G4，停留在 Gsus4。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 4,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "iii7",
+            "isBorrowed": false,
+            "tension": 0.44,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.6,
+          "pedalDepth": 0.68,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "sus4",
+            "bassRelPc": null,
+            "roman": "Vsus4",
+            "isBorrowed": false,
+            "tension": 0.5,
+            "tensionPhase": "resolving"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.58,
+          "pedalDepth": 0.7,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 0.5,
+          "relSemitone": 4,
+          "velocity": 80,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": 7,
+          "velocity": 70,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 0.5,
+          "duration": 0.5,
+          "relSemitone": 2,
+          "velocity": 78,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": 0,
+          "velocity": 76,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": 4,
+          "velocity": 66,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": -3,
+          "velocity": 74,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": -5,
+          "velocity": 76,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": 2,
+          "velocity": 64,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        }
+      ]
+    },
+    {
+      "measureIndex": 16,
+      "sectionName": "二段 · 羽调式色彩转折",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.0,
+      "causalNote": "和声色彩偏向 A 小五声（vi7 为中心），琵琶于低弦 A3-C4-E4-A4 弹奏深沉旋律。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 9,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "vi7",
+            "isBorrowed": false,
+            "tension": 0.38,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.58,
+          "pedalDepth": 0.74,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": -15,
+          "velocity": 74,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": -12,
+          "velocity": 72,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": -8,
+          "velocity": 76,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": -3,
+          "velocity": 80,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": 4,
+          "velocity": 66,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": -5,
+          "velocity": 74,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        }
+      ]
+    },
+    {
+      "measureIndex": 17,
+      "sectionName": "二段 · 羽调式色彩转折",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.02,
+      "causalNote": "古筝奏出 Dm7 与 Fmaj7，琵琶自 E4 渐升至 C5，长笛以 A5-G5 同步拓展音域。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 2,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "ii7",
+            "isBorrowed": false,
+            "tension": 0.48,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.62,
+          "pedalDepth": 0.72,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.52,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.64,
+          "pedalDepth": 0.72,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 0.5,
+          "relSemitone": -8,
+          "velocity": 76,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 0,
+          "duration": 2,
+          "relSemitone": 9,
+          "velocity": 72,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 0.5,
+          "duration": 0.5,
+          "relSemitone": -5,
+          "velocity": 78,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": -3,
+          "velocity": 82,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": 0,
+          "velocity": 84,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": 7,
+          "velocity": 70,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": 2,
+          "velocity": 86,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        }
+      ]
+    },
+    {
+      "measureIndex": 18,
+      "sectionName": "二段 · 羽调式色彩转折",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.04,
+      "causalNote": "和声经 Em7 与 Am7 推进，琵琶演奏密集八分音符滚奏式过渡，准备全奏高潮。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 4,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "iii7",
+            "isBorrowed": false,
+            "tension": 0.56,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.66,
+          "pedalDepth": 0.68,
+          "pedalRefresh": true,
+          "arpDensity": 8,
+          "channel": 3
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 9,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "vi7",
+            "isBorrowed": false,
+            "tension": 0.52,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.66,
+          "pedalDepth": 0.68,
+          "pedalRefresh": true,
+          "arpDensity": 8,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 0.5,
+          "relSemitone": 4,
+          "velocity": 84,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 0.5,
+          "duration": 0.5,
+          "relSemitone": 2,
+          "velocity": 82,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": 0,
+          "velocity": 80,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": -3,
+          "velocity": 78,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 0.5,
+          "relSemitone": 0,
+          "velocity": 82,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2.5,
+          "duration": 0.5,
+          "relSemitone": 2,
+          "velocity": 84,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 3,
+          "duration": 0.5,
+          "relSemitone": 4,
+          "velocity": 86,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 3.5,
+          "duration": 0.5,
+          "relSemitone": 7,
+          "velocity": 88,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        }
+      ]
+    },
+    {
+      "measureIndex": 19,
+      "sectionName": "二段 · 属准备合尾",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.98,
+      "causalNote": "在 G7sus4 上完成对答收束，琵琶回落至 G4-E4-D4，长笛同步停在 G5。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "dom7sus4",
+            "bassRelPc": null,
+            "roman": "V7sus4",
+            "isBorrowed": false,
+            "tension": 0.62,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.64,
+          "pedalDepth": 0.72,
+          "pedalRefresh": true,
+          "arpDensity": 8,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": 9,
+          "velocity": 86,
+          "articulation": "climax",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 0,
+          "duration": 2,
+          "relSemitone": 2,
+          "velocity": 70,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": 7,
+          "velocity": 82,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": 4,
+          "velocity": 78,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": 7,
+          "velocity": 74,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": 2,
+          "velocity": 76,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        }
+      ]
+    },
+    {
+      "measureIndex": 20,
+      "sectionName": "三段 · 密集合奏叠进",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.02,
+      "causalNote": "古筝增强至高密度分解织体，琵琶与长笛在 Cmaj6 上展开快速五声交错线条。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj6",
+            "bassRelPc": null,
+            "roman": "I6",
+            "isBorrowed": false,
+            "tension": 0.34,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.72,
+          "pedalDepth": 0.56,
+          "pedalRefresh": true,
+          "arpDensity": 10,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 0.5,
+          "relSemitone": -12,
+          "velocity": 82,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": 4,
+          "velocity": 74,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 0.5,
+          "duration": 0.5,
+          "relSemitone": -10,
+          "velocity": 80,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": -8,
+          "velocity": 84,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": 7,
+          "velocity": 78,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": -5,
+          "velocity": 86,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 0.5,
+          "relSemitone": -3,
+          "velocity": 88,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": 12,
+          "velocity": 82,
+          "articulation": "climax",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 2.5,
+          "duration": 0.5,
+          "relSemitone": -5,
+          "velocity": 84,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 3,
+          "duration": 0.5,
+          "relSemitone": -8,
+          "velocity": 82,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 3.5,
+          "duration": 0.5,
+          "relSemitone": -5,
+          "velocity": 84,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        }
+      ]
+    },
+    {
+      "measureIndex": 21,
+      "sectionName": "三段 · 密集合奏叠进",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.06,
+      "causalNote": "速度推进至 1.06 倍，和声经 Am7 与 Fadd9，琵琶弹奏高频挑轮式八分连奏。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 9,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "vi7",
+            "isBorrowed": false,
+            "tension": 0.46,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.76,
+          "pedalDepth": 0.52,
+          "pedalRefresh": true,
+          "arpDensity": 10,
+          "channel": 3
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "add9",
+            "bassRelPc": null,
+            "roman": "IVadd9",
+            "isBorrowed": false,
+            "tension": 0.54,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.78,
+          "pedalDepth": 0.52,
+          "pedalRefresh": true,
+          "arpDensity": 10,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 0.5,
+          "relSemitone": -3,
+          "velocity": 86,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 0,
+          "duration": 1.5,
+          "relSemitone": 9,
+          "velocity": 78,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 0.5,
+          "duration": 0.5,
+          "relSemitone": 0,
+          "velocity": 88,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": 2,
+          "velocity": 90,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": 4,
+          "velocity": 92,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": 7,
+          "velocity": 76,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 2,
+          "duration": 0.5,
+          "relSemitone": 7,
+          "velocity": 94,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": 9,
+          "velocity": 80,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 2.5,
+          "duration": 0.5,
+          "relSemitone": 4,
+          "velocity": 88,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 3,
+          "duration": 0.5,
+          "relSemitone": 2,
+          "velocity": 86,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 3.5,
+          "duration": 0.5,
+          "relSemitone": 0,
+          "velocity": 86,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        }
+      ]
+    },
+    {
+      "measureIndex": 22,
+      "sectionName": "三段 · 密集合奏叠进",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.1,
+      "causalNote": "速度升至 1.10 倍，长笛攀升至 C6（MIDI 84）最高峰，琵琶以跨八度低高音交替。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 2,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "ii7",
+            "isBorrowed": false,
+            "tension": 0.58,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.8,
+          "pedalDepth": 0.48,
+          "pedalRefresh": true,
+          "arpDensity": 10,
+          "channel": 3
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "dom7sus4",
+            "bassRelPc": null,
+            "roman": "V7sus4",
+            "isBorrowed": false,
+            "tension": 0.66,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.82,
+          "pedalDepth": 0.48,
+          "pedalRefresh": true,
+          "arpDensity": 10,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 0.5,
+          "relSemitone": -10,
+          "velocity": 84,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": 7,
+          "velocity": 78,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 0.5,
+          "duration": 0.5,
+          "relSemitone": -3,
+          "velocity": 88,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": -5,
+          "velocity": 84,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": 9,
+          "velocity": 82,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": 2,
+          "velocity": 90,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 0.5,
+          "relSemitone": 4,
+          "velocity": 92,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": 12,
+          "velocity": 86,
+          "articulation": "climax",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 2.5,
+          "duration": 0.5,
+          "relSemitone": 7,
+          "velocity": 94,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 3,
+          "duration": 0.5,
+          "relSemitone": 9,
+          "velocity": 96,
+          "articulation": "climax",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 3.5,
+          "duration": 0.5,
+          "relSemitone": 7,
+          "velocity": 90,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        }
+      ]
+    },
+    {
+      "measureIndex": 23,
+      "sectionName": "三段 · 密集合奏叠进",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.14,
+      "causalNote": "合奏峰值（速度倍率 1.14），三件乐器在 Cmaj6 与 Em7 上呈现紧密五声对位。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj6",
+            "bassRelPc": null,
+            "roman": "I6",
+            "isBorrowed": false,
+            "tension": 0.48,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.84,
+          "pedalDepth": 0.46,
+          "pedalRefresh": true,
+          "arpDensity": 10,
+          "channel": 3
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 4,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "iii7",
+            "isBorrowed": false,
+            "tension": 0.56,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.82,
+          "pedalDepth": 0.48,
+          "pedalRefresh": true,
+          "arpDensity": 10,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 0.5,
+          "relSemitone": 9,
+          "velocity": 96,
+          "articulation": "climax",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 0,
+          "duration": 1.5,
+          "relSemitone": 9,
+          "velocity": 82,
+          "articulation": "climax",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 0.5,
+          "duration": 0.5,
+          "relSemitone": 7,
+          "velocity": 92,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": 4,
+          "velocity": 90,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": 2,
+          "velocity": 88,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": 7,
+          "velocity": 78,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 2,
+          "duration": 0.5,
+          "relSemitone": 4,
+          "velocity": 90,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": 4,
+          "velocity": 76,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 2.5,
+          "duration": 0.5,
+          "relSemitone": 7,
+          "velocity": 92,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 3,
+          "duration": 0.5,
+          "relSemitone": 4,
+          "velocity": 88,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 3.5,
+          "duration": 0.5,
+          "relSemitone": 2,
+          "velocity": 86,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        }
+      ]
+    },
+    {
+      "measureIndex": 24,
+      "sectionName": "三段 · 密集合奏叠进",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.14,
+      "causalNote": "保持 1.14 倍推进速率，琵琶于中音区强奏 D4-E4-G4-A4 过渡音型，古筝呼应 Fmaj7。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "maj7",
+            "bassRelPc": null,
+            "roman": "IVmaj7",
+            "isBorrowed": false,
+            "tension": 0.6,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.8,
+          "pedalDepth": 0.5,
+          "pedalRefresh": true,
+          "arpDensity": 10,
+          "channel": 3
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj",
+            "bassRelPc": 4,
+            "roman": "I/3",
+            "isBorrowed": false,
+            "tension": 0.44,
+            "tensionPhase": "resolving"
+          },
+          "arpStyle": "baroque_wave",
+          "dynamics": 0.78,
+          "pedalDepth": 0.52,
+          "pedalRefresh": true,
+          "arpDensity": 8,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 0.5,
+          "relSemitone": 0,
+          "velocity": 88,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": 2,
+          "velocity": 74,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 0.5,
+          "duration": 0.5,
+          "relSemitone": -3,
+          "velocity": 84,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": -5,
+          "velocity": 82,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": 0,
+          "velocity": 72,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": -8,
+          "velocity": 80,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 0.5,
+          "relSemitone": -5,
+          "velocity": 84,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": 7,
+          "velocity": 76,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 2.5,
+          "duration": 0.5,
+          "relSemitone": -3,
+          "velocity": 86,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 3,
+          "duration": 0.5,
+          "relSemitone": 0,
+          "velocity": 88,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 3.5,
+          "duration": 0.5,
+          "relSemitone": 2,
+          "velocity": 86,
+          "articulation": "staccato",
+          "midiOverride": null,
+          "channel": 5
+        }
+      ]
+    },
+    {
+      "measureIndex": 25,
+      "sectionName": "三段 · 合奏高潮回落",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.1,
+      "causalNote": "速率逐步放缓至 1.10 倍，琵琶沿 C5-A4-G4-E4 级进回落，长笛下行至 D5。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 9,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "vi7",
+            "isBorrowed": false,
+            "tension": 0.44,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.72,
+          "pedalDepth": 0.6,
+          "pedalRefresh": true,
+          "arpDensity": 8,
+          "channel": 3
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 2,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "ii7",
+            "isBorrowed": false,
+            "tension": 0.48,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.7,
+          "pedalDepth": 0.62,
+          "pedalRefresh": true,
+          "arpDensity": 8,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 0.5,
+          "relSemitone": 4,
+          "velocity": 84,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 0,
+          "duration": 2,
+          "relSemitone": 4,
+          "velocity": 70,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 0.5,
+          "duration": 0.5,
+          "relSemitone": 2,
+          "velocity": 80,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": 0,
+          "velocity": 80,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 0.5,
+          "relSemitone": -3,
+          "velocity": 76,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": 2,
+          "velocity": 66,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 2.5,
+          "duration": 0.5,
+          "relSemitone": -5,
+          "velocity": 74,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": -8,
+          "velocity": 72,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        }
+      ]
+    },
+    {
+      "measureIndex": 26,
+      "sectionName": "三段 · 合奏高潮回落",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 1.04,
+      "causalNote": "经 G7sus4 属和弦收敛，琵琶音域回落至 D4-C4-A3-G3 并减弱力度。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "dom7sus4",
+            "bassRelPc": null,
+            "roman": "V7sus4",
+            "isBorrowed": false,
+            "tension": 0.52,
+            "tensionPhase": "critical"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.64,
+          "pedalDepth": 0.68,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "sus4",
+            "bassRelPc": null,
+            "roman": "Vsus4",
+            "isBorrowed": false,
+            "tension": 0.44,
+            "tensionPhase": "resolving"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.58,
+          "pedalDepth": 0.72,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": -10,
+          "velocity": 72,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 0,
+          "duration": 2,
+          "relSemitone": 2,
+          "velocity": 62,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": -12,
+          "velocity": 68,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": -15,
+          "velocity": 66,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": -17,
+          "velocity": 68,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": -5,
+          "velocity": 58,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        }
+      ]
+    },
+    {
+      "measureIndex": 27,
+      "sectionName": "三段 · 回归平静终止",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.98,
+      "causalNote": "回到 Csus2 主和弦，琵琶奏出 C4-E4-G4 上行音程开启最后尾声。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "sus2",
+            "bassRelPc": null,
+            "roman": "Isus2",
+            "isBorrowed": false,
+            "tension": 0.16,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "lyrical_roll",
+          "dynamics": 0.5,
+          "pedalDepth": 0.76,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": -12,
+          "velocity": 68,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": -8,
+          "velocity": 68,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": -5,
+          "velocity": 70,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        }
+      ]
+    },
+    {
+      "measureIndex": 28,
+      "sectionName": "尾声 · 合尾归静收束",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.94,
+      "causalNote": "琵琶再现核心主题片段 E4-G4-A4-C5，长笛以稀疏五声音程在上方轻轻跟随。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "maj6",
+            "bassRelPc": null,
+            "roman": "I6",
+            "isBorrowed": false,
+            "tension": 0.14,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "raindrop_wave",
+          "dynamics": 0.44,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 6,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": -8,
+          "velocity": 66,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1,
+          "duration": 0.5,
+          "relSemitone": -5,
+          "velocity": 64,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": -3,
+          "velocity": 66,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": 0,
+          "velocity": 68,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": 7,
+          "velocity": 54,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        }
+      ]
+    },
+    {
+      "measureIndex": 29,
+      "sectionName": "尾声 · 合尾归静收束",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.9,
+      "causalNote": "和声经 Am7 转至 Fadd9，琵琶弹奏 A4-G4-E4-D4 合尾下行音型。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 9,
+            "quality": "min7",
+            "bassRelPc": null,
+            "roman": "vi7",
+            "isBorrowed": false,
+            "tension": 0.24,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "raindrop_wave",
+          "dynamics": 0.4,
+          "pedalDepth": 0.8,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 3
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "chord": {
+            "rootRelPc": 5,
+            "quality": "add9",
+            "bassRelPc": null,
+            "roman": "IVadd9",
+            "isBorrowed": false,
+            "tension": 0.28,
+            "tensionPhase": "departing"
+          },
+          "arpStyle": "raindrop_wave",
+          "dynamics": 0.38,
+          "pedalDepth": 0.82,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": -3,
+          "velocity": 64,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 0,
+          "duration": 2,
+          "relSemitone": 4,
+          "velocity": 52,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 1,
+          "duration": 1,
+          "relSemitone": -5,
+          "velocity": 60,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 1,
+          "relSemitone": -8,
+          "velocity": 58,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": 2,
+          "velocity": 50,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 3,
+          "duration": 1,
+          "relSemitone": -10,
+          "velocity": 56,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        }
+      ]
+    },
+    {
+      "measureIndex": 30,
+      "sectionName": "尾声 · 合尾归静收束",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.86,
+      "causalNote": "古筝奏出 Gsus4 属悬留后收敛，琵琶从 C4 稳落至低音 G3。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 7,
+            "quality": "sus4",
+            "bassRelPc": null,
+            "roman": "Vsus4",
+            "isBorrowed": false,
+            "tension": 0.3,
+            "tensionPhase": "resolving"
+          },
+          "arpStyle": "raindrop_wave",
+          "dynamics": 0.36,
+          "pedalDepth": 0.84,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1.5,
+          "relSemitone": -12,
+          "velocity": 58,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 0,
+          "duration": 2,
+          "relSemitone": 2,
+          "velocity": 48,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 1.5,
+          "duration": 0.5,
+          "relSemitone": -15,
+          "velocity": 54,
+          "articulation": "legato",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": -17,
+          "velocity": 56,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "relSemitone": -5,
+          "velocity": 46,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        }
+      ]
+    },
+    {
+      "measureIndex": 31,
+      "sectionName": "尾声 · 合尾归静收束",
+      "beatsPerMeasure": 4,
+      "rubatoFactor": 0.8,
+      "causalNote": "全曲最终归于 Csus2，古筝轻拨琶音的同时，琵琶停在 C4 与长笛停在 C5 结束。",
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 4,
+          "chord": {
+            "rootRelPc": 0,
+            "quality": "sus2",
+            "bassRelPc": null,
+            "roman": "Isus2",
+            "isBorrowed": false,
+            "tension": 0.06,
+            "tensionPhase": "home"
+          },
+          "arpStyle": "raindrop_wave",
+          "dynamics": 0.32,
+          "pedalDepth": 0.88,
+          "pedalRefresh": true,
+          "arpDensity": 4,
+          "channel": 3
+        }
+      ],
+      "melody": [
+        {
+          "beat": 0,
+          "duration": 1,
+          "relSemitone": -17,
+          "velocity": 54,
+          "articulation": "bell",
+          "midiOverride": null,
+          "channel": 5
+        },
+        {
+          "beat": 0,
+          "duration": 4,
+          "relSemitone": 0,
+          "velocity": 48,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 8
+        },
+        {
+          "beat": 1,
+          "duration": 3,
+          "relSemitone": -12,
+          "velocity": 56,
+          "articulation": "tenuto",
+          "midiOverride": null,
+          "channel": 5
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+# UNSTRUNG v4 Portable GPU Worker Configuration
+# Copy to worker.toml (or set UNSTRUNG_WORKER_CONFIG=/path/to/worker.toml).
+# Any setting can be overridden via UNSTRUNG_WORKER_* environment variables.
+
+[server]
+host = "127.0.0.1"
+port = 17891
+# Optional bearer token required on /v1/* routes (empty = disabled for trusted loopback)
+api_key = ""
+max_upload_mb = 128
+cors_origins = ["*"]
+
+[compute]
+# "auto" | "cuda" | "mps" | "mlx" | "cpu"
+device = "auto"
+# Directory for downloaded model checkpoints & profile snapshots (relative or absolute via env)
+model_cache_dir = "./cache/models"
+profiles_dir = "./data/profiles"
+
+[separation]
+# Preferred separator backend ("auto" | "audio_separator" | "demucs")
+backend = "auto"
+# Checkpoint or model name passed to the installed separator backend
+model_name = "htdemucs_6s"
+
+[vocal]
+# Optional external HTTP URL for mixed neural audio reference generation (UNSTRUNG_AUDIO_GEN_URL)
+audio_gen_url = ""
+audio_gen_api_key = ""
+audio_gen_timeout_sec = 120.0
+
+# Optional DiffSinger / OpenUtau HTTP endpoint or CLI command template for SVS mode
+svs_backend_url = ""
+svs_cli_cmd = ""
+
+# Optional Seed-VC / RVC HTTP endpoint or CLI command template for SVC mode
+svc_backend_url = ""
+svc_cli_cmd = ""

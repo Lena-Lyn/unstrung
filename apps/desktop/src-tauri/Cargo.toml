@@ -1,0 +1,25 @@
+[package]
+name = "unstrung-desktop"
+version = "0.1.0"
+description = "Unstrung (无弦) Causal Musical Performance & Audio Workstation"
+authors = ["Unstrung Contributors"]
+edition = "2021"
+
+# Standalone from root Cargo workspace so desktop packaging remains decoupled.
+[workspace]
+
+[lib]
+name = "unstrung_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+unstrung-providers = { path = "../../../crates/unstrung-providers" }
+unstrung-server = { path = "../../../crates/unstrung-server" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = { version = "2", features = [] }
+tokio = { version = "1", features = ["rt-multi-thread"] }
+url = "2"

@@ -1,0 +1,17 @@
+[package]
+name = "unstrung-conductor"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+unstrung-protocol.workspace = true
+unstrung-theory.workspace = true
+parking_lot.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+
+[lints]
+workspace = true

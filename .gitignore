@@ -1,0 +1,45 @@
+# Local machine / developer overrides (NEVER commit)
+config.local.toml
+*.local.toml
+*.command
+.env
+.env.*
+
+# Personal / non-public local scores (NEVER commit copyrighted scores)
+assets/repertoire/local/
+
+# Rust / Cargo
+/target/
+**/target/
+Cargo.lock
+
+# Node / Web / Tauri
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vite/
+apps/desktop/src-tauri/target/
+apps/desktop/src-tauri/gen/
+
+# Python / GPU Worker
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Runtime databases, recordings, downloaded models & soundbanks
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.marw
+*.unstrung-act
+*.unstrung-act.json
+*.safetensors
+/models/
+assets/soundbanks/downloaded/
+.DS_Store

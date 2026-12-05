@@ -1,0 +1,44 @@
+Unstrung (无弦)
+Copyright (c) 2026 Unstrung Contributors
+
+This project is dual-licensed under the MIT License and the Apache License,
+Version 2.0. You may choose either license.
+
+-------------------------------------------------------------------------------
+1. Bundled Public-Domain Repertoire
+-------------------------------------------------------------------------------
+All score files shipped under `assets/repertoire/*.unstrung.json` are
+arrangements of public-domain classical or traditional folk compositions:
+- Johann Pachelbel — Canon in D (public domain)
+- Ludwig van Beethoven — Piano Sonata No. 14, Op. 27 No. 2 (public domain)
+- Claude Debussy — Clair de Lune (public domain)
+- Erik Satie — Gymnopédie No. 1 (public domain)
+- Anonymous — Romance de Amor / Spanish Romance (traditional / public domain)
+- Traditional Chinese — Fisherman's Song at Dusk (渔舟唱晚, public domain)
+- Traditional Chinese — Moonlit Night on the Spring River (春江花月夜, public domain)
+- Traditional Japanese — Sakura Sakura Variations (樱花变奏曲, public domain)
+
+No copyrighted modern compositions are included in this repository. Users who
+import personal MIDI files or scores are solely responsible for ensuring they
+hold the rights to use those works.
+
+-------------------------------------------------------------------------------
+2. Bundled 3D, HDRI, and PBR Visual Assets (CC0 1.0 Universal)
+-------------------------------------------------------------------------------
+All 3D models, environment maps, and PBR textures under
+`apps/desktop/web/public/assets/` are CC0 1.0 Universal (Public Domain
+Dedication). See `apps/desktop/web/public/assets/THIRD_PARTY_ASSETS.md` for
+full per-file provenance.
+
+-------------------------------------------------------------------------------
+3. SoundFont / Sample Library Notice & Trademarks
+-------------------------------------------------------------------------------
+No proprietary audio samples or commercial sound libraries are bundled with
+this repository. Unstrung provides independent format loaders for SF2, SFZ,
+and user-supplied EXS24/CAF files solely for interoperability with soundbanks
+that the user legally downloads or owns on their own machine.
+
+All third-party product names, file format names, and trademarks mentioned for
+compatibility (including SoundFont, SFZ, CoreAudio, EXS24, Logic Pro,
+GarageBand, OpenAI, MIDI, and OSC) remain the property of their respective
+owners and do not imply endorsement or affiliation.
